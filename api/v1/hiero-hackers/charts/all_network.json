@@ -1,0 +1,285 @@
+{
+ "note": "Each bubble is a repository, sized by its active contributors; two repos are linked when they share contributors. Bubble colour is the repo's category; the link threshold scales with org size.",
+ "methodology": [
+  "Take every tracked contributor activity (PRs opened, reviews, merges, issues, labels) and reduce it to which people were active in which repositories.",
+  "Make each repository a node, sized by how many contributors it has.",
+  "Link two repositories when they share contributors; the link's thickness is how many they share. Links use all contributors, active or not, so latent structure shows even in a quiet period.",
+  "Thin the links with a minimum-shared threshold that scales with the number of repositories, so a dense organisation stays readable rather than becoming a hairball."
+ ],
+ "schema_version": 1,
+ "id": "all_network",
+ "kind": "network",
+ "org": "hiero-hackers",
+ "source": "all_network_nodes.csv",
+ "metric": "contributor_comembership",
+ "unit": "Repositories linked by shared contributors",
+ "population": "A node is a repository with recorded contributors (bots excluded); its size is how many were active there in the last 90 days. A link joins two repositories that share enough contributors: the threshold is one shared contributor per six repositories in the organisation, at least one.",
+ "dimensions": [
+  "repo",
+  "link"
+ ],
+ "member_label": "contributors",
+ "categories": [
+  {
+   "key": "SDKs",
+   "label": "SDKs",
+   "color": "#0EA5E9"
+  },
+  {
+   "key": "Identity / DID",
+   "label": "Identity / DID",
+   "color": "#8B5CF6"
+  },
+  {
+   "key": "Core network",
+   "label": "Core network",
+   "color": "#F97316"
+  },
+  {
+   "key": "Tooling / DevEx",
+   "label": "Tooling / DevEx",
+   "color": "#F59E0B"
+  },
+  {
+   "key": "Governance",
+   "label": "Governance",
+   "color": "#EF4444"
+  },
+  {
+   "key": "Apps / Integrations",
+   "label": "Apps / Integrations",
+   "color": "#EC4899"
+  },
+  {
+   "key": "Other",
+   "label": "Other",
+   "color": "#94A3B8"
+  }
+ ],
+ "window": {
+  "kind": "snapshot",
+  "days": null,
+  "end": "2026-12-17T04:12:10.274056+00:00"
+ },
+ "nodes": [
+  {
+   "id": "analytics",
+   "active": 18,
+   "total": 32,
+   "category": "Tooling / DevEx",
+   "x": -0.257,
+   "y": 0.0217
+  },
+  {
+   "id": "sdk-automations",
+   "active": 5,
+   "total": 8,
+   "category": "Tooling / DevEx",
+   "x": -0.8897,
+   "y": -1.2742
+  },
+  {
+   "id": "hiero-sdk-v3-prototyping",
+   "active": 5,
+   "total": 5,
+   "category": "SDKs",
+   "x": -3.15,
+   "y": -3.5429
+  },
+  {
+   "id": "hiero-enterprise-js",
+   "active": 4,
+   "total": 9,
+   "category": "Apps / Integrations",
+   "x": 0.1717,
+   "y": -0.7032
+  },
+  {
+   "id": "hiero-tck-action",
+   "active": 2,
+   "total": 2,
+   "category": "Other",
+   "x": -2.25,
+   "y": -3.5429
+  },
+  {
+   "id": "governance",
+   "active": 1,
+   "total": 14,
+   "category": "Governance",
+   "x": -1.5102,
+   "y": 0.1779
+  },
+  {
+   "id": "hiero-streams-rs",
+   "active": 1,
+   "total": 5,
+   "category": "Other",
+   "x": -0.3044,
+   "y": 1.9229
+  },
+  {
+   "id": "hiero-x402",
+   "active": 0,
+   "total": 4,
+   "category": "Other",
+   "x": 0.0897,
+   "y": -1.9229
+  },
+  {
+   "id": "hiero-checkout",
+   "active": 0,
+   "total": 3,
+   "category": "Other",
+   "x": 1.5102,
+   "y": 0.0698
+  },
+  {
+   "id": "hiero-block-verifier-js",
+   "active": 0,
+   "total": 2,
+   "category": "Other",
+   "x": -1.35,
+   "y": -3.5429
+  },
+  {
+   "id": "hiero-did-sdk-rs",
+   "active": 0,
+   "total": 2,
+   "category": "Identity / DID",
+   "x": -0.45,
+   "y": -3.5429
+  },
+  {
+   "id": "hiero-journal-rs",
+   "active": 0,
+   "total": 2,
+   "category": "Other",
+   "x": 0.45,
+   "y": -3.5429
+  },
+  {
+   "id": "hiero-payment-requests",
+   "active": 0,
+   "total": 2,
+   "category": "Other",
+   "x": 1.35,
+   "y": -3.5429
+  },
+  {
+   "id": "hiero-verify-fn",
+   "active": 0,
+   "total": 2,
+   "category": "Other",
+   "x": 2.25,
+   "y": -3.5429
+  },
+  {
+   "id": "hiero-enterprise-proxy",
+   "active": 0,
+   "total": 1,
+   "category": "Apps / Integrations",
+   "x": 3.15,
+   "y": -3.5429
+  },
+  {
+   "id": "hiero-notifications",
+   "active": 0,
+   "total": 1,
+   "category": "Other",
+   "x": -3.15,
+   "y": -4.4429
+  },
+  {
+   "id": "hiero-receipts",
+   "active": 0,
+   "total": 1,
+   "category": "Other",
+   "x": -2.25,
+   "y": -4.4429
+  },
+  {
+   "id": "hiero-sdk-csharp",
+   "active": 0,
+   "total": 1,
+   "category": "SDKs",
+   "x": -1.35,
+   "y": -4.4429
+  },
+  {
+   "id": "rs-hiero-mirror-node",
+   "active": 0,
+   "total": 1,
+   "category": "Core network",
+   "x": -0.45,
+   "y": -4.4429
+  },
+  {
+   "id": "vscode-hedera-transaction-viewer",
+   "active": 0,
+   "total": 1,
+   "category": "Other",
+   "x": 0.45,
+   "y": -4.4429
+  }
+ ],
+ "edges": [
+  {
+   "source": "analytics",
+   "target": "sdk-automations",
+   "shared": 6
+  },
+  {
+   "source": "analytics",
+   "target": "hiero-enterprise-js",
+   "shared": 5
+  },
+  {
+   "source": "analytics",
+   "target": "governance",
+   "shared": 4
+  },
+  {
+   "source": "analytics",
+   "target": "hiero-streams-rs",
+   "shared": 4
+  },
+  {
+   "source": "analytics",
+   "target": "hiero-checkout",
+   "shared": 3
+  },
+  {
+   "source": "hiero-checkout",
+   "target": "hiero-enterprise-js",
+   "shared": 3
+  },
+  {
+   "source": "analytics",
+   "target": "hiero-x402",
+   "shared": 3
+  },
+  {
+   "source": "governance",
+   "target": "hiero-enterprise-js",
+   "shared": 3
+  },
+  {
+   "source": "hiero-enterprise-js",
+   "target": "hiero-x402",
+   "shared": 3
+  },
+  {
+   "source": "hiero-enterprise-js",
+   "target": "sdk-automations",
+   "shared": 3
+  },
+  {
+   "source": "hiero-x402",
+   "target": "sdk-automations",
+   "shared": 3
+  }
+ ],
+ "generated_at": "2026-12-17T04:12:10.274056+00:00",
+ "stale": false
+}

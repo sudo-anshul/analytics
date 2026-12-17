@@ -1,0 +1,266 @@
+{
+ "note": "The 25 highest six-month scores are shown first; search or show all to see every row. Stronger colour means a higher score; the scale lists each shade's range, and every cell states its exact value.",
+ "methodology": [
+  "Take every tracked event in the last six months \u2014 issues opened, PRs opened, reviews, merges \u2014 excluding bots.",
+  "Weight each event (issues \u00d72, reviews \u00d73, PRs opened \u00d73, merges \u00d72) and bucket it by the month it happened.",
+  "Sum the weighted score per contributor per month.",
+  "Rank contributors by their six-month total and keep the top 25.",
+  "Colour each cell by its monthly score (greener = more active)."
+ ],
+ "schema_version": 1,
+ "id": "contributor_activity_heatmap",
+ "kind": "matrix",
+ "org": "LFDT-CLPR",
+ "source": "contributor_activity_heatmap.csv",
+ "metric": "weighted_activity",
+ "unit": "Weighted monthly activity score",
+ "population": "A weighted score, not a count: issues \u00d72, reviews \u00d73, prs created \u00d73, prs merged \u00d72. Other activity (comments, labels) is not scored. Columns are the last 6 complete calendar months (UTC); the current month is excluded. Bots are excluded. Each row is one person.",
+ "dimensions": [
+  "contributor",
+  "column"
+ ],
+ "row": {
+  "key": "contributor name",
+  "label": "Contributor"
+ },
+ "sublabel": {
+  "key": "role",
+  "label": "Highest role"
+ },
+ "total": {
+  "key": "activity score",
+  "label": "Six-month score"
+ },
+ "columns": [
+  {
+   "key": "2026-06",
+   "label": "2026-06"
+  },
+  {
+   "key": "2026-07",
+   "label": "2026-07"
+  },
+  {
+   "key": "2026-08",
+   "label": "2026-08"
+  },
+  {
+   "key": "2026-09",
+   "label": "2026-09"
+  },
+  {
+   "key": "2026-10",
+   "label": "2026-10"
+  },
+  {
+   "key": "2026-11",
+   "label": "2026-11"
+  }
+ ],
+ "value_label": "Weighted activity score",
+ "scale": {
+  "min": 0,
+  "max": 115,
+  "steps": 5
+ },
+ "missing": null,
+ "avatars": true,
+ "top_n": 25,
+ "value_format": "integer",
+ "window": {
+  "kind": "snapshot",
+  "days": null,
+  "end": "2026-12-17T04:15:53.482733+00:00"
+ },
+ "rows": [
+  {
+   "contributor name": "shayansal",
+   "role": "General User",
+   "activity score": 118,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 3,
+   "2026-10": 115,
+   "2026-11": 0
+  },
+  {
+   "contributor name": "jwagantall",
+   "role": "General User",
+   "activity score": 114,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 12,
+   "2026-10": 84,
+   "2026-11": 18
+  },
+  {
+   "contributor name": "edward-swirldslabs",
+   "role": "Maintainer",
+   "activity score": 101,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 10,
+   "2026-10": 29,
+   "2026-11": 62
+  },
+  {
+   "contributor name": "ryjones",
+   "role": "General User",
+   "activity score": 49,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 25,
+   "2026-10": 19,
+   "2026-11": 5
+  },
+  {
+   "contributor name": "hendrikebbers",
+   "role": "Maintainer",
+   "activity score": 48,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 6,
+   "2026-10": 33,
+   "2026-11": 9
+  },
+  {
+   "contributor name": "danielmarv",
+   "role": "Committer",
+   "activity score": 41,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 0,
+   "2026-11": 41
+  },
+  {
+   "contributor name": "tinker-michaelj",
+   "role": "Committer",
+   "activity score": 29,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 24,
+   "2026-11": 5
+  },
+  {
+   "contributor name": "jasuwienas",
+   "role": "Committer",
+   "activity score": 25,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 17,
+   "2026-11": 8
+  },
+  {
+   "contributor name": "Reccetech",
+   "role": "General User",
+   "activity score": 14,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 3,
+   "2026-11": 11
+  },
+  {
+   "contributor name": "lukasz-hashgraph",
+   "role": "Committer",
+   "activity score": 12,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 9,
+   "2026-11": 3
+  },
+  {
+   "contributor name": "kpachhai",
+   "role": "General User",
+   "activity score": 9,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 0,
+   "2026-11": 9
+  },
+  {
+   "contributor name": "viniciusjssouza",
+   "role": "Committer",
+   "activity score": 9,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 0,
+   "2026-11": 9
+  },
+  {
+   "contributor name": "Ndacyayisenga-droid",
+   "role": "General User",
+   "activity score": 3,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 0,
+   "2026-11": 3
+  },
+  {
+   "contributor name": "Neeharika-Sompalli",
+   "role": "Committer",
+   "activity score": 3,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 3,
+   "2026-11": 0
+  },
+  {
+   "contributor name": "chipleinen",
+   "role": "General User",
+   "activity score": 3,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 3,
+   "2026-11": 0
+  },
+  {
+   "contributor name": "mhess-swl",
+   "role": "Committer",
+   "activity score": 3,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 0,
+   "2026-11": 3
+  },
+  {
+   "contributor name": "exploreriii",
+   "role": "General User",
+   "activity score": 2,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 2,
+   "2026-11": 0
+  }
+ ],
+ "generated_at": "2026-12-17T04:15:53.482733+00:00",
+ "stale": false
+}

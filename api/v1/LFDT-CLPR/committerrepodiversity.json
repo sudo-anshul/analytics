@@ -1,0 +1,110 @@
+{
+ "id": "committerrepodiversity",
+ "title": "Committer organisation diversity by repo",
+ "description": "The Maintainers tab's table over committers instead of maintainers: per repo, how many committers it has, how many distinct employers they span, the largest employer and its share of resolved committers, and the independent / unknown counts. Read it against the Maintainers tab \u2014 a repo whose maintainers are single-employer but whose committers are not has a bench it could promote from. The 'unknown' count is higher here, so weigh a single-employer reading against it.",
+ "source": "repo_affiliation_diversity_committers.csv",
+ "columns": [
+  {
+   "key": "repo",
+   "label": "repo",
+   "description": "The repository name."
+  },
+  {
+   "key": "committers",
+   "label": "committers",
+   "format": "number",
+   "description": "Number of committers active in this repository."
+  },
+  {
+   "key": "distinct_orgs",
+   "label": "distinct orgs",
+   "format": "number",
+   "description": "Number of distinct organisations these committers span."
+  },
+  {
+   "key": "top_org",
+   "label": "largest org",
+   "description": "The organisation with the most committers in this repository."
+  },
+  {
+   "key": "top_org_pct",
+   "label": "largest org %",
+   "format": "percent",
+   "description": "Share of committers in this repository belonging to the largest organisation."
+  },
+  {
+   "key": "independent",
+   "label": "independent",
+   "description": "Committers with no curated employer affiliation, counted separately."
+  },
+  {
+   "key": "unknown",
+   "label": "unknown",
+   "description": "Committers whose employer could not be determined."
+  },
+  {
+   "key": "organisations",
+   "label": "organisations",
+   "description": "Organisation mix - full list of organisations with mapped committers in this repository."
+  }
+ ],
+ "rows": [
+  {
+   "repo": "clpr-endpoint",
+   "committers": 10,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 89,
+   "independent": 1,
+   "unknown": 1,
+   "organisations": "Hashgraph"
+  },
+  {
+   "repo": "clpr-spec",
+   "committers": 6,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 83,
+   "independent": 1,
+   "unknown": 0,
+   "organisations": "Hashgraph"
+  },
+  {
+   "repo": "clpr-website",
+   "committers": 7,
+   "distinct_orgs": 2,
+   "top_org": "Hashgraph",
+   "top_org_pct": 71,
+   "independent": 1,
+   "unknown": 0,
+   "organisations": "Hashgraph, OpenElements"
+  },
+  {
+   "repo": "clpr-e2e",
+   "committers": 24,
+   "distinct_orgs": 3,
+   "top_org": "Hashgraph",
+   "top_org_pct": 82,
+   "independent": 2,
+   "unknown": 2,
+   "organisations": "Hashgraph, BlockyDevs, LimeChain"
+  },
+  {
+   "repo": "clpr-smart-contracts",
+   "committers": 15,
+   "distinct_orgs": 3,
+   "top_org": "Hashgraph",
+   "top_org_pct": 73,
+   "independent": 2,
+   "unknown": 0,
+   "organisations": "Hashgraph, BlockyDevs, LimeChain"
+  }
+ ],
+ "row_count": 5,
+ "label": "Committers",
+ "generated_at": "2026-12-17T04:15:54.171620+00:00",
+ "stale": false,
+ "group": "Organisation diversity",
+ "macro": "Governance",
+ "absorbed_by": "repodiversity"
+}

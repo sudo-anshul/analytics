@@ -1,0 +1,174 @@
+{
+ "id": "teamdiversity",
+ "title": "Team organisation concentration",
+ "description": "Per governance team: how many members resolve to an employer, how many distinct employers they span, the largest employer and its share, and the concentration (HHI, 10000 = one employer). 'single employer' = one employer holds every resolved seat \u2014 a capture / bus-factor risk, most serious for admin, release, security, and maintainer teams; teams with more unmapped than resolved members are never flagged. 'unknown' is how many members aren't in the affiliations map (mostly non-maintainers), so read a flag on a mostly-unknown team with caution. Most concentrated first.",
+ "source": "team_affiliation_diversity.csv",
+ "columns": [
+  {
+   "key": "team",
+   "label": "team",
+   "description": "The governance team."
+  },
+  {
+   "key": "members",
+   "label": "members",
+   "description": "The total number of members in the team."
+  },
+  {
+   "key": "resolved",
+   "label": "resolved",
+   "description": "The number of members whose employer has been resolved."
+  },
+  {
+   "key": "distinct_orgs",
+   "label": "distinct orgs",
+   "description": "The number of distinct organisations the members are affiliated with."
+  },
+  {
+   "key": "top_org",
+   "label": "largest org",
+   "description": "The organisation with the most members in the team."
+  },
+  {
+   "key": "top_org_pct",
+   "label": "largest org %",
+   "format": "percent",
+   "description": "The percentage of members in the team belonging to the largest organisation."
+  },
+  {
+   "key": "hhi",
+   "label": "HHI",
+   "description": "The Herfindahl-Hirschman Index for organisation concentration."
+  },
+  {
+   "key": "unknown",
+   "label": "unknown",
+   "description": "The number of members whose employer could not be determined."
+  },
+  {
+   "key": "single_employer",
+   "label": "single employer",
+   "description": "The number of teams where one employer holds all resolved seats."
+  },
+  {
+   "key": "organisations",
+   "label": "organisation mix",
+   "description": "A list of organisations with mapped members in the team."
+  }
+ ],
+ "rows": [
+  {
+   "team": "clpr-e2e-committers",
+   "members": 6,
+   "resolved": 5,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 100,
+   "hhi": 10000,
+   "unknown": 1,
+   "single_employer": true,
+   "organisations": "Hashgraph 5"
+  },
+  {
+   "team": "clpr-release-engineers",
+   "members": 5,
+   "resolved": 5,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 100,
+   "hhi": 10000,
+   "unknown": 0,
+   "single_employer": true,
+   "organisations": "Hashgraph 5"
+  },
+  {
+   "team": "clpr-endpoint-committers",
+   "members": 5,
+   "resolved": 4,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 100,
+   "hhi": 10000,
+   "unknown": 1,
+   "single_employer": true,
+   "organisations": "Hashgraph 4"
+  },
+  {
+   "team": "clpr-maintainers",
+   "members": 3,
+   "resolved": 3,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 100,
+   "hhi": 10000,
+   "unknown": 0,
+   "single_employer": true,
+   "organisations": "Hashgraph 3"
+  },
+  {
+   "team": "lfdt-staff",
+   "members": 3,
+   "resolved": 3,
+   "distinct_orgs": 1,
+   "top_org": "Linux Foundation",
+   "top_org_pct": 100,
+   "hhi": 10000,
+   "unknown": 0,
+   "single_employer": true,
+   "organisations": "Linux Foundation 3"
+  },
+  {
+   "team": "clpr-spec-committers",
+   "members": 7,
+   "resolved": 7,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 86,
+   "hhi": 7551,
+   "unknown": 0,
+   "single_employer": false,
+   "organisations": "Hashgraph 6, Independent 1"
+  },
+  {
+   "team": "security-maintainers",
+   "members": 3,
+   "resolved": 3,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 67,
+   "hhi": 5556,
+   "unknown": 0,
+   "single_employer": false,
+   "organisations": "Hashgraph 2, Independent 1"
+  },
+  {
+   "team": "clpr-smart-contracts-committers",
+   "members": 10,
+   "resolved": 10,
+   "distinct_orgs": 3,
+   "top_org": "Hashgraph",
+   "top_org_pct": 70,
+   "hhi": 5200,
+   "unknown": 0,
+   "single_employer": false,
+   "organisations": "Hashgraph 7, BlockyDevs 1, LimeChain 1, Independent 1"
+  },
+  {
+   "team": "clpr-website-committers",
+   "members": 2,
+   "resolved": 2,
+   "distinct_orgs": 2,
+   "top_org": "OpenElements",
+   "top_org_pct": 50,
+   "hhi": 5000,
+   "unknown": 0,
+   "single_employer": false,
+   "organisations": "OpenElements 1, Hashgraph 1"
+  }
+ ],
+ "row_count": 9,
+ "generated_at": "2026-12-17T04:15:54.198389+00:00",
+ "stale": false,
+ "group": "Organisation diversity",
+ "macro": "Governance"
+}

@@ -1,0 +1,3328 @@
+{
+ "id": "gonedark",
+ "title": "Permission-holders with no recent activity",
+ "description": "Permission-holders with no recorded activity in any repo within the selected period; 'All time' lists those with no recorded activity at all. Useful for keeping access lists current. A blank 'days since active' means no recorded activity yet. The 'quiet permission-holders' KPI tile above stays at a fixed 180-day threshold regardless of the tab.",
+ "source": "role_coverage_globally_quiet.csv",
+ "columns": [
+  {
+   "key": "user",
+   "label": "user",
+   "description": "The permission-holder's GitHub login."
+  },
+  {
+   "key": "highest_role",
+   "label": "highest role",
+   "description": "The most senior governance role this user holds anywhere: maintainer, committer, triage, or general."
+  },
+  {
+   "key": "roles",
+   "label": "roles held",
+   "description": "All governance roles this user holds, across repositories."
+  },
+  {
+   "key": "repos_held",
+   "label": "repos",
+   "format": "number",
+   "description": "Number of repositories where this user holds a governance role."
+  },
+  {
+   "key": "days_since_active",
+   "label": "days since active",
+   "format": "number",
+   "description": "Days since this user's last recorded activity. Blank means no recorded activity yet."
+  },
+  {
+   "key": "last_active",
+   "label": "last active",
+   "format": "date",
+   "description": "The most recent date this user had any tracked activity, across all repositories."
+  }
+ ],
+ "rows": [
+  {
+   "user": "artemkaaas",
+   "highest_role": "maintainer",
+   "roles": "maintainer",
+   "repos_held": 4,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "ashcherbakov",
+   "highest_role": "maintainer",
+   "roles": "maintainer",
+   "repos_held": 4,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "christinaharter",
+   "highest_role": "maintainer",
+   "roles": "maintainer",
+   "repos_held": 1,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "daniela-barbosa",
+   "highest_role": "maintainer",
+   "roles": "maintainer",
+   "repos_held": 1,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "davidwboswell",
+   "highest_role": "maintainer",
+   "roles": "maintainer",
+   "repos_held": 1,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "drgorb",
+   "highest_role": "maintainer",
+   "roles": "committer, maintainer",
+   "repos_held": 3,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "evelynlwong",
+   "highest_role": "committer",
+   "roles": "committer",
+   "repos_held": 1,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "harasz",
+   "highest_role": "maintainer",
+   "roles": "committer, maintainer",
+   "repos_held": 2,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "hartm",
+   "highest_role": "maintainer",
+   "roles": "maintainer",
+   "repos_held": 1,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "izik",
+   "highest_role": "committer",
+   "roles": "committer",
+   "repos_held": 1,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "minyu66",
+   "highest_role": "maintainer",
+   "roles": "maintainer",
+   "repos_held": 1,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "ramkumar-sankar",
+   "highest_role": "triage",
+   "roles": "triage",
+   "repos_held": 4,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "seanbohan",
+   "highest_role": "maintainer",
+   "roles": "maintainer",
+   "repos_held": 1,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "sentx-dev",
+   "highest_role": "committer",
+   "roles": "committer",
+   "repos_held": 1,
+   "days_since_active": null,
+   "last_active": null
+  },
+  {
+   "user": "thelinuxfoundation",
+   "highest_role": "maintainer",
+   "roles": "maintainer",
+   "repos_held": 1,
+   "days_since_active": null,
+   "last_active": null
+  }
+ ],
+ "row_count": 15,
+ "generated_at": "2026-12-17T04:08:56.024431+00:00",
+ "stale": false,
+ "periods": {
+  "7d": [
+   {
+    "user": "christinaharter",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "ashcherbakov",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "artemkaaas",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "izik",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "minyu66",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "hartm",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "harasz",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "ramkumar-sankar",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 4,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "thelinuxfoundation",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "sentx-dev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "seanbohan",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "evelynlwong",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "drgorb",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 3,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "davidwboswell",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "daniela-barbosa",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "publu",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2590.0,
+    "last_active": "2019-11-14 01:27:38+00:00"
+   },
+   {
+    "user": "lucashenning",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2122.0,
+    "last_active": "2021-02-24 00:29:27+00:00"
+   },
+   {
+    "user": "H-Bart",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2104.0,
+    "last_active": "2021-03-13 19:05:21+00:00"
+   },
+   {
+    "user": "donaldthibeau",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2018.0,
+    "last_active": "2021-06-07 18:28:48+00:00"
+   },
+   {
+    "user": "RECDeFi",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2018.0,
+    "last_active": "2021-06-07 19:52:03+00:00"
+   },
+   {
+    "user": "gerbert-vandenberghe",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1933.0,
+    "last_active": "2021-08-31 10:08:59+00:00"
+   },
+   {
+    "user": "chung-chao",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1927.0,
+    "last_active": "2021-09-06 04:23:10+00:00"
+   },
+   {
+    "user": "tim-mchale",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1910.0,
+    "last_active": "2021-09-23 18:04:31+00:00"
+   },
+   {
+    "user": "danielnorkin",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1891.0,
+    "last_active": "2021-10-12 21:33:56+00:00"
+   },
+   {
+    "user": "cacampbell",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1889.0,
+    "last_active": "2021-10-15 01:10:37+00:00"
+   },
+   {
+    "user": "jayv80",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1822.0,
+    "last_active": "2021-12-20 22:33:44+00:00"
+   },
+   {
+    "user": "superboo",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1709.0,
+    "last_active": "2022-04-12 20:11:31+00:00"
+   },
+   {
+    "user": "paulatcalaxy",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1695.0,
+    "last_active": "2022-04-26 21:50:21+00:00"
+   },
+   {
+    "user": "cijujohn",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1661.0,
+    "last_active": "2022-05-30 14:18:20+00:00"
+   },
+   {
+    "user": "scalemaildev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1639.0,
+    "last_active": "2022-06-22 00:12:48+00:00"
+   },
+   {
+    "user": "anighanta",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1638.0,
+    "last_active": "2022-06-22 14:32:58+00:00"
+   },
+   {
+    "user": "som-web23",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1601.0,
+    "last_active": "2022-07-29 14:42:41+00:00"
+   },
+   {
+    "user": "failfmi",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1598.0,
+    "last_active": "2022-08-01 19:31:11+00:00"
+   },
+   {
+    "user": "raykhoaza",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1596.0,
+    "last_active": "2022-08-04 00:12:12+00:00"
+   },
+   {
+    "user": "statop",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1560.0,
+    "last_active": "2022-09-08 15:15:26+00:00"
+   },
+   {
+    "user": "Cooper-Kunz",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1513.0,
+    "last_active": "2022-10-25 13:51:08+00:00"
+   },
+   {
+    "user": "janaakhterov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1510.0,
+    "last_active": "2022-10-28 21:26:24+00:00"
+   },
+   {
+    "user": "rocketmay",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 1413.0,
+    "last_active": "2023-02-03 01:56:23+00:00"
+   },
+   {
+    "user": "dimitar-dinev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1350.0,
+    "last_active": "2023-04-06 15:35:59+00:00"
+   },
+   {
+    "user": "sam-at-luther",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1274.0,
+    "last_active": "2023-06-21 14:10:18+00:00"
+   },
+   {
+    "user": "anvabr",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1266.0,
+    "last_active": "2023-06-29 14:16:07+00:00"
+   },
+   {
+    "user": "soharang",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1140.0,
+    "last_active": "2023-11-02 08:56:29+00:00"
+   },
+   {
+    "user": "qnswirlds",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1105.0,
+    "last_active": "2023-12-07 14:08:50+00:00"
+   },
+   {
+    "user": "Diegoescalonaro",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 3,
+    "days_since_active": 1084.0,
+    "last_active": "2023-12-28 09:55:57+00:00"
+   },
+   {
+    "user": "nickpoorman",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1008.0,
+    "last_active": "2024-03-13 16:23:23+00:00"
+   },
+   {
+    "user": "fessmm",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 972.0,
+    "last_active": "2024-04-18 17:08:42+00:00"
+   },
+   {
+    "user": "Ashe-Oro",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 889.0,
+    "last_active": "2024-07-10 15:05:17+00:00"
+   },
+   {
+    "user": "justin-atwell",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 833.0,
+    "last_active": "2024-09-04 14:32:35+00:00"
+   },
+   {
+    "user": "jascks",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 806.0,
+    "last_active": "2024-10-01 20:03:15+00:00"
+   },
+   {
+    "user": "anastasiya-kovaliova",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 776.0,
+    "last_active": "2024-10-31 15:58:20+00:00"
+   },
+   {
+    "user": "litt3",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 765.0,
+    "last_active": "2024-11-11 16:39:12+00:00"
+   },
+   {
+    "user": "ebadiere",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 761.0,
+    "last_active": "2024-11-15 14:39:58+00:00"
+   },
+   {
+    "user": "victor-yanev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 727.0,
+    "last_active": "2024-12-19 09:03:19+00:00"
+   },
+   {
+    "user": "tannerjfco",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 678.0,
+    "last_active": "2025-02-06 18:09:28+00:00"
+   },
+   {
+    "user": "david-bakin-sl",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 671.0,
+    "last_active": "2025-02-13 18:22:06+00:00"
+   },
+   {
+    "user": "mattp-swirldslabs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 18:07:39+00:00"
+   },
+   {
+    "user": "iwsimon",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 15:58:47+00:00"
+   },
+   {
+    "user": "thomas-swirlds-labs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 15:24:11+00:00"
+   },
+   {
+    "user": "povolev15",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 14:26:57+00:00"
+   },
+   {
+    "user": "Sheng-Long",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 623.0,
+    "last_active": "2025-04-02 22:52:09+00:00"
+   },
+   {
+    "user": "sumanair",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 618.0,
+    "last_active": "2025-04-07 13:37:23+00:00"
+   },
+   {
+    "user": "RickyLB",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 610.0,
+    "last_active": "2025-04-16 00:04:42+00:00"
+   },
+   {
+    "user": "CMiville42",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 602.0,
+    "last_active": "2025-04-23 18:28:44+00:00"
+   },
+   {
+    "user": "bguiz",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 597.0,
+    "last_active": "2025-04-28 06:11:20+00:00"
+   },
+   {
+    "user": "matteriben",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 586.0,
+    "last_active": "2025-05-09 16:05:30+00:00"
+   },
+   {
+    "user": "isavov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 586.0,
+    "last_active": "2025-05-09 17:19:42+00:00"
+   },
+   {
+    "user": "justynspooner",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 581.0,
+    "last_active": "2025-05-14 09:51:37+00:00"
+   },
+   {
+    "user": "kenthejr",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 567.0,
+    "last_active": "2025-05-28 21:00:44+00:00"
+   },
+   {
+    "user": "ChangoBuitrago",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 547.0,
+    "last_active": "2025-06-17 22:20:57+00:00"
+   },
+   {
+    "user": "MiroslavGatsanoga",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 524.0,
+    "last_active": "2025-07-10 11:34:20+00:00"
+   },
+   {
+    "user": "vtronkov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 509.0,
+    "last_active": "2025-07-25 09:19:44+00:00"
+   },
+   {
+    "user": "mehcode",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 494.0,
+    "last_active": "2025-08-10 03:00:09+00:00"
+   },
+   {
+    "user": "mwb-al",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 490.0,
+    "last_active": "2025-08-13 10:56:59+00:00"
+   },
+   {
+    "user": "bubo",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 482.0,
+    "last_active": "2025-08-21 14:01:43+00:00"
+   },
+   {
+    "user": "teacoat",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 478.0,
+    "last_active": "2025-08-25 19:37:12+00:00"
+   },
+   {
+    "user": "Perseverance",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 471.0,
+    "last_active": "2025-09-01 16:31:25+00:00"
+   },
+   {
+    "user": "sergmetelin",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 449.0,
+    "last_active": "2025-09-23 15:24:56+00:00"
+   },
+   {
+    "user": "AliNik4n",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 442.0,
+    "last_active": "2025-09-30 15:48:44+00:00"
+   },
+   {
+    "user": "se7enarianelabs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 4,
+    "days_since_active": 436.0,
+    "last_active": "2025-10-06 11:14:12+00:00"
+   },
+   {
+    "user": "littletarzan",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 411.0,
+    "last_active": "2025-10-31 16:42:34+00:00"
+   },
+   {
+    "user": "gregscullard",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 404.0,
+    "last_active": "2025-11-07 11:37:23+00:00"
+   },
+   {
+    "user": "bugbytesinc",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 375.0,
+    "last_active": "2025-12-06 18:19:11+00:00"
+   },
+   {
+    "user": "KononovAndrey",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 366.0,
+    "last_active": "2025-12-15 16:03:40+00:00"
+   },
+   {
+    "user": "paulo-caldas",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 334.0,
+    "last_active": "2026-01-16 09:43:26+00:00"
+   },
+   {
+    "user": "nadineloepfe",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 316.0,
+    "last_active": "2026-02-03 15:39:35+00:00"
+   },
+   {
+    "user": "chelleswf",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 315.0,
+    "last_active": "2026-02-04 15:06:10+00:00"
+   },
+   {
+    "user": "konstantinabl",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 5,
+    "days_since_active": 313.0,
+    "last_active": "2026-02-06 16:09:40+00:00"
+   },
+   {
+    "user": "olsentorfinn",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 292.0,
+    "last_active": "2026-02-27 17:15:42+00:00"
+   },
+   {
+    "user": "acuarica",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 287.0,
+    "last_active": "2026-03-04 21:25:35+00:00"
+   },
+   {
+    "user": "sebtiem",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 278.0,
+    "last_active": "2026-03-13 16:02:21+00:00"
+   },
+   {
+    "user": "lukelee-sl",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 6,
+    "days_since_active": 275.0,
+    "last_active": "2026-03-16 14:33:42+00:00"
+   },
+   {
+    "user": "HGraphPunks",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 264.0,
+    "last_active": "2026-03-27 15:30:38+00:00"
+   },
+   {
+    "user": "Toktar",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": 259.0,
+    "last_active": "2026-04-01 17:35:25+00:00"
+   },
+   {
+    "user": "0xivanov",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 11,
+    "days_since_active": 245.0,
+    "last_active": "2026-04-15 13:08:37+00:00"
+   },
+   {
+    "user": "Evdokia-Georgieva",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 240.0,
+    "last_active": "2026-04-20 11:33:07+00:00"
+   },
+   {
+    "user": "prajeeta15",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 234.0,
+    "last_active": "2026-04-26 19:26:50+00:00"
+   },
+   {
+    "user": "misiek-blocky",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 226.0,
+    "last_active": "2026-05-04 08:03:04+00:00"
+   },
+   {
+    "user": "Akshat8510",
+    "highest_role": "committer",
+    "roles": "committer, triage",
+    "repos_held": 5,
+    "days_since_active": 222.0,
+    "last_active": "2026-05-08 23:19:32+00:00"
+   },
+   {
+    "user": "0x-ds",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 219.0,
+    "last_active": "2026-05-11 17:27:05+00:00"
+   },
+   {
+    "user": "venilinvasilev",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 11,
+    "days_since_active": 204.0,
+    "last_active": "2026-05-26 04:33:13+00:00"
+   },
+   {
+    "user": "mariodimitrovv",
+    "highest_role": "committer",
+    "roles": "committer, triage",
+    "repos_held": 10,
+    "days_since_active": 198.0,
+    "last_active": "2026-06-01 12:02:38+00:00"
+   },
+   {
+    "user": "ty-swirldslabs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 197.0,
+    "last_active": "2026-06-02 16:33:20+00:00"
+   },
+   {
+    "user": "shezaan-hashgraph",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 181.0,
+    "last_active": "2026-06-18 15:43:51+00:00"
+   },
+   {
+    "user": "tech0priyanshu",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 5,
+    "days_since_active": 177.0,
+    "last_active": "2026-06-23 03:14:29+00:00"
+   },
+   {
+    "user": "cliffclick",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 168.0,
+    "last_active": "2026-07-01 17:08:16+00:00"
+   },
+   {
+    "user": "devmab",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 168.0,
+    "last_active": "2026-07-01 06:09:39+00:00"
+   },
+   {
+    "user": "quiet-node",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 167.0,
+    "last_active": "2026-07-02 20:54:46+00:00"
+   },
+   {
+    "user": "matevszm",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 166.0,
+    "last_active": "2026-07-03 10:57:02+00:00"
+   },
+   {
+    "user": "simzzz",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 163.0,
+    "last_active": "2026-07-06 17:49:04+00:00"
+   },
+   {
+    "user": "mahmoudian1",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 163.0,
+    "last_active": "2026-07-06 19:32:11+00:00"
+   },
+   {
+    "user": "rozekmichal",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 160.0,
+    "last_active": "2026-07-09 07:29:23+00:00"
+   },
+   {
+    "user": "cheese-cakee",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 155.0,
+    "last_active": "2026-07-14 21:25:51+00:00"
+   },
+   {
+    "user": "gsstoykov",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 12,
+    "days_since_active": 148.0,
+    "last_active": "2026-07-21 15:20:07+00:00"
+   },
+   {
+    "user": "ivaylonikolov7",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 11,
+    "days_since_active": 146.0,
+    "last_active": "2026-07-23 10:50:16+00:00"
+   },
+   {
+    "user": "a-saksena",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 13,
+    "days_since_active": 145.0,
+    "last_active": "2026-07-24 22:12:02+00:00"
+   },
+   {
+    "user": "ElijahLynn",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 141.0,
+    "last_active": "2026-07-28 23:46:55+00:00"
+   },
+   {
+    "user": "rbair23",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 8,
+    "days_since_active": 106.0,
+    "last_active": "2026-09-01 15:03:49+00:00"
+   },
+   {
+    "user": "Daniel-K-Ivanov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 106.0,
+    "last_active": "2026-09-01 08:06:41+00:00"
+   },
+   {
+    "user": "MilanWR",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": 105.0,
+    "last_active": "2026-09-02 16:00:33+00:00"
+   },
+   {
+    "user": "piotrswierzy",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 105.0,
+    "last_active": "2026-09-02 15:55:08+00:00"
+   },
+   {
+    "user": "Mark-Swirlds",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 105.0,
+    "last_active": "2026-09-02 23:58:52+00:00"
+   },
+   {
+    "user": "Grigorov-Georgi",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 104.0,
+    "last_active": "2026-09-03 11:39:39+00:00"
+   },
+   {
+    "user": "lbaird",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 5,
+    "days_since_active": 99.0,
+    "last_active": "2026-09-08 14:01:29+00:00"
+   },
+   {
+    "user": "Abhijeet2409",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 98.0,
+    "last_active": "2026-09-09 12:56:42+00:00"
+   },
+   {
+    "user": "jasuwienas",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 93.0,
+    "last_active": "2026-09-14 07:45:00+00:00"
+   },
+   {
+    "user": "BartoszSolkaBD",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 89.0,
+    "last_active": "2026-09-18 11:50:05+00:00"
+   },
+   {
+    "user": "itsbrandondev",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 6,
+    "days_since_active": 83.0,
+    "last_active": "2026-09-24 19:30:05+00:00"
+   },
+   {
+    "user": "lpetrovic05",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 83.0,
+    "last_active": "2026-09-24 11:21:29+00:00"
+   },
+   {
+    "user": "theekrystallee",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 3,
+    "days_since_active": 82.0,
+    "last_active": "2026-09-25 17:42:55+00:00"
+   },
+   {
+    "user": "pratyay85",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 75.0,
+    "last_active": "2026-10-02 05:21:41+00:00"
+   },
+   {
+    "user": "kfbr",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 75.0,
+    "last_active": "2026-10-02 17:38:07+00:00"
+   },
+   {
+    "user": "parvninama",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 75.0,
+    "last_active": "2026-10-02 13:10:52+00:00"
+   },
+   {
+    "user": "lukasz-hashgraph",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 3,
+    "days_since_active": 70.0,
+    "last_active": "2026-10-07 20:07:20+00:00"
+   },
+   {
+    "user": "RaphaelMessian",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 70.0,
+    "last_active": "2026-10-07 15:32:07+00:00"
+   },
+   {
+    "user": "boris-bonin",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 5,
+    "days_since_active": 65.0,
+    "last_active": "2026-10-12 07:53:43+00:00"
+   },
+   {
+    "user": "SimiHunjan",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 18,
+    "days_since_active": 57.0,
+    "last_active": "2026-10-20 22:19:14+00:00"
+   },
+   {
+    "user": "andrewb1269",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 12,
+    "days_since_active": 56.0,
+    "last_active": "2026-10-21 15:35:49+00:00"
+   },
+   {
+    "user": "mmyslblocky",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 55.0,
+    "last_active": "2026-10-22 15:05:58+00:00"
+   },
+   {
+    "user": "diogper",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 55.0,
+    "last_active": "2026-10-22 09:32:15+00:00"
+   },
+   {
+    "user": "dalvizu",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 54.0,
+    "last_active": "2026-10-24 04:02:41+00:00"
+   },
+   {
+    "user": "tmctl",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 44.0,
+    "last_active": "2026-11-02 18:42:40+00:00"
+   },
+   {
+    "user": "tomzhenghedera",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 42.0,
+    "last_active": "2026-11-04 04:21:43+00:00"
+   },
+   {
+    "user": "rwalworth",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 12,
+    "days_since_active": 40.0,
+    "last_active": "2026-11-06 20:33:29+00:00"
+   },
+   {
+    "user": "Mounil2005",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 39.0,
+    "last_active": "2026-11-07 21:25:44+00:00"
+   },
+   {
+    "user": "bootcodes",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 37.0,
+    "last_active": "2026-11-09 07:04:55+00:00"
+   },
+   {
+    "user": "allison-hashgraph",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 36.0,
+    "last_active": "2026-11-10 16:42:28+00:00"
+   },
+   {
+    "user": "agadzhalov",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 6,
+    "days_since_active": 36.0,
+    "last_active": "2026-11-10 12:10:44+00:00"
+   },
+   {
+    "user": "radkomih",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 35.0,
+    "last_active": "2026-11-11 08:32:22+00:00"
+   },
+   {
+    "user": "rsinha",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 30.0,
+    "last_active": "2026-11-16 23:09:26+00:00"
+   },
+   {
+    "user": "Nana-EC",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 8,
+    "days_since_active": 30.0,
+    "last_active": "2026-11-17 02:03:18+00:00"
+   },
+   {
+    "user": "akugal",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 29.0,
+    "last_active": "2026-11-17 19:23:24+00:00"
+   },
+   {
+    "user": "joshmarinacci",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 29.0,
+    "last_active": "2026-11-17 17:44:59+00:00"
+   },
+   {
+    "user": "berryware",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 27.0,
+    "last_active": "2026-11-19 14:36:24+00:00"
+   },
+   {
+    "user": "Reccetech",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 7,
+    "days_since_active": 23.0,
+    "last_active": "2026-11-23 21:57:53+00:00"
+   },
+   {
+    "user": "exploreriii",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 17,
+    "days_since_active": 20.0,
+    "last_active": "2026-11-26 08:53:55+00:00"
+   },
+   {
+    "user": "Lemeri123",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 19.0,
+    "last_active": "2026-11-27 14:59:04+00:00"
+   },
+   {
+    "user": "popowycz",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": 15.0,
+    "last_active": "2026-12-01 15:35:16+00:00"
+   },
+   {
+    "user": "stoqnkpL",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 6,
+    "days_since_active": 14.0,
+    "last_active": "2026-12-02 11:23:42+00:00"
+   },
+   {
+    "user": "tajang97",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 4,
+    "days_since_active": 14.0,
+    "last_active": "2026-12-02 12:22:47+00:00"
+   },
+   {
+    "user": "aderevets",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 13.0,
+    "last_active": "2026-12-03 15:55:34+00:00"
+   },
+   {
+    "user": "Adityarya11",
+    "highest_role": "committer",
+    "roles": "committer, triage",
+    "repos_held": 10,
+    "days_since_active": 13.0,
+    "last_active": "2026-12-03 15:23:36+00:00"
+   },
+   {
+    "user": "mxtartaglia-sl",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 9.0,
+    "last_active": "2026-12-07 12:17:52+00:00"
+   },
+   {
+    "user": "ryjones",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 2,
+    "days_since_active": 8.0,
+    "last_active": "2026-12-08 12:46:48+00:00"
+   }
+  ],
+  "30d": [
+   {
+    "user": "artemkaaas",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "ashcherbakov",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "daniela-barbosa",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "christinaharter",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "harasz",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "hartm",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "izik",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "minyu66",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "thelinuxfoundation",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "ramkumar-sankar",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 4,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "seanbohan",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "sentx-dev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "davidwboswell",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "drgorb",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 3,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "evelynlwong",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "publu",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2590.0,
+    "last_active": "2019-11-14 01:27:38+00:00"
+   },
+   {
+    "user": "lucashenning",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2122.0,
+    "last_active": "2021-02-24 00:29:27+00:00"
+   },
+   {
+    "user": "H-Bart",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2104.0,
+    "last_active": "2021-03-13 19:05:21+00:00"
+   },
+   {
+    "user": "RECDeFi",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2018.0,
+    "last_active": "2021-06-07 19:52:03+00:00"
+   },
+   {
+    "user": "donaldthibeau",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2018.0,
+    "last_active": "2021-06-07 18:28:48+00:00"
+   },
+   {
+    "user": "gerbert-vandenberghe",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1933.0,
+    "last_active": "2021-08-31 10:08:59+00:00"
+   },
+   {
+    "user": "chung-chao",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1927.0,
+    "last_active": "2021-09-06 04:23:10+00:00"
+   },
+   {
+    "user": "tim-mchale",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1910.0,
+    "last_active": "2021-09-23 18:04:31+00:00"
+   },
+   {
+    "user": "danielnorkin",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1891.0,
+    "last_active": "2021-10-12 21:33:56+00:00"
+   },
+   {
+    "user": "cacampbell",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1889.0,
+    "last_active": "2021-10-15 01:10:37+00:00"
+   },
+   {
+    "user": "jayv80",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1822.0,
+    "last_active": "2021-12-20 22:33:44+00:00"
+   },
+   {
+    "user": "superboo",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1709.0,
+    "last_active": "2022-04-12 20:11:31+00:00"
+   },
+   {
+    "user": "paulatcalaxy",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1695.0,
+    "last_active": "2022-04-26 21:50:21+00:00"
+   },
+   {
+    "user": "cijujohn",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1661.0,
+    "last_active": "2022-05-30 14:18:20+00:00"
+   },
+   {
+    "user": "scalemaildev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1639.0,
+    "last_active": "2022-06-22 00:12:48+00:00"
+   },
+   {
+    "user": "anighanta",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1638.0,
+    "last_active": "2022-06-22 14:32:58+00:00"
+   },
+   {
+    "user": "som-web23",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1601.0,
+    "last_active": "2022-07-29 14:42:41+00:00"
+   },
+   {
+    "user": "failfmi",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1598.0,
+    "last_active": "2022-08-01 19:31:11+00:00"
+   },
+   {
+    "user": "raykhoaza",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1596.0,
+    "last_active": "2022-08-04 00:12:12+00:00"
+   },
+   {
+    "user": "statop",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1560.0,
+    "last_active": "2022-09-08 15:15:26+00:00"
+   },
+   {
+    "user": "Cooper-Kunz",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1513.0,
+    "last_active": "2022-10-25 13:51:08+00:00"
+   },
+   {
+    "user": "janaakhterov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1510.0,
+    "last_active": "2022-10-28 21:26:24+00:00"
+   },
+   {
+    "user": "rocketmay",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 1413.0,
+    "last_active": "2023-02-03 01:56:23+00:00"
+   },
+   {
+    "user": "dimitar-dinev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1350.0,
+    "last_active": "2023-04-06 15:35:59+00:00"
+   },
+   {
+    "user": "sam-at-luther",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1274.0,
+    "last_active": "2023-06-21 14:10:18+00:00"
+   },
+   {
+    "user": "anvabr",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1266.0,
+    "last_active": "2023-06-29 14:16:07+00:00"
+   },
+   {
+    "user": "soharang",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1140.0,
+    "last_active": "2023-11-02 08:56:29+00:00"
+   },
+   {
+    "user": "qnswirlds",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1105.0,
+    "last_active": "2023-12-07 14:08:50+00:00"
+   },
+   {
+    "user": "Diegoescalonaro",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 3,
+    "days_since_active": 1084.0,
+    "last_active": "2023-12-28 09:55:57+00:00"
+   },
+   {
+    "user": "nickpoorman",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1008.0,
+    "last_active": "2024-03-13 16:23:23+00:00"
+   },
+   {
+    "user": "fessmm",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 972.0,
+    "last_active": "2024-04-18 17:08:42+00:00"
+   },
+   {
+    "user": "Ashe-Oro",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 889.0,
+    "last_active": "2024-07-10 15:05:17+00:00"
+   },
+   {
+    "user": "justin-atwell",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 833.0,
+    "last_active": "2024-09-04 14:32:35+00:00"
+   },
+   {
+    "user": "jascks",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 806.0,
+    "last_active": "2024-10-01 20:03:15+00:00"
+   },
+   {
+    "user": "anastasiya-kovaliova",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 776.0,
+    "last_active": "2024-10-31 15:58:20+00:00"
+   },
+   {
+    "user": "litt3",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 765.0,
+    "last_active": "2024-11-11 16:39:12+00:00"
+   },
+   {
+    "user": "ebadiere",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 761.0,
+    "last_active": "2024-11-15 14:39:58+00:00"
+   },
+   {
+    "user": "victor-yanev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 727.0,
+    "last_active": "2024-12-19 09:03:19+00:00"
+   },
+   {
+    "user": "tannerjfco",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 678.0,
+    "last_active": "2025-02-06 18:09:28+00:00"
+   },
+   {
+    "user": "david-bakin-sl",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 671.0,
+    "last_active": "2025-02-13 18:22:06+00:00"
+   },
+   {
+    "user": "thomas-swirlds-labs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 15:24:11+00:00"
+   },
+   {
+    "user": "iwsimon",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 15:58:47+00:00"
+   },
+   {
+    "user": "mattp-swirldslabs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 18:07:39+00:00"
+   },
+   {
+    "user": "povolev15",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 14:26:57+00:00"
+   },
+   {
+    "user": "Sheng-Long",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 623.0,
+    "last_active": "2025-04-02 22:52:09+00:00"
+   },
+   {
+    "user": "sumanair",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 618.0,
+    "last_active": "2025-04-07 13:37:23+00:00"
+   },
+   {
+    "user": "RickyLB",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 610.0,
+    "last_active": "2025-04-16 00:04:42+00:00"
+   },
+   {
+    "user": "CMiville42",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 602.0,
+    "last_active": "2025-04-23 18:28:44+00:00"
+   },
+   {
+    "user": "bguiz",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 597.0,
+    "last_active": "2025-04-28 06:11:20+00:00"
+   },
+   {
+    "user": "isavov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 586.0,
+    "last_active": "2025-05-09 17:19:42+00:00"
+   },
+   {
+    "user": "matteriben",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 586.0,
+    "last_active": "2025-05-09 16:05:30+00:00"
+   },
+   {
+    "user": "justynspooner",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 581.0,
+    "last_active": "2025-05-14 09:51:37+00:00"
+   },
+   {
+    "user": "kenthejr",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 567.0,
+    "last_active": "2025-05-28 21:00:44+00:00"
+   },
+   {
+    "user": "ChangoBuitrago",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 547.0,
+    "last_active": "2025-06-17 22:20:57+00:00"
+   },
+   {
+    "user": "MiroslavGatsanoga",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 524.0,
+    "last_active": "2025-07-10 11:34:20+00:00"
+   },
+   {
+    "user": "vtronkov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 509.0,
+    "last_active": "2025-07-25 09:19:44+00:00"
+   },
+   {
+    "user": "mehcode",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 494.0,
+    "last_active": "2025-08-10 03:00:09+00:00"
+   },
+   {
+    "user": "mwb-al",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 490.0,
+    "last_active": "2025-08-13 10:56:59+00:00"
+   },
+   {
+    "user": "bubo",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 482.0,
+    "last_active": "2025-08-21 14:01:43+00:00"
+   },
+   {
+    "user": "teacoat",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 478.0,
+    "last_active": "2025-08-25 19:37:12+00:00"
+   },
+   {
+    "user": "Perseverance",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 471.0,
+    "last_active": "2025-09-01 16:31:25+00:00"
+   },
+   {
+    "user": "sergmetelin",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 449.0,
+    "last_active": "2025-09-23 15:24:56+00:00"
+   },
+   {
+    "user": "AliNik4n",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 442.0,
+    "last_active": "2025-09-30 15:48:44+00:00"
+   },
+   {
+    "user": "se7enarianelabs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 4,
+    "days_since_active": 436.0,
+    "last_active": "2025-10-06 11:14:12+00:00"
+   },
+   {
+    "user": "littletarzan",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 411.0,
+    "last_active": "2025-10-31 16:42:34+00:00"
+   },
+   {
+    "user": "gregscullard",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 404.0,
+    "last_active": "2025-11-07 11:37:23+00:00"
+   },
+   {
+    "user": "bugbytesinc",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 375.0,
+    "last_active": "2025-12-06 18:19:11+00:00"
+   },
+   {
+    "user": "KononovAndrey",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 366.0,
+    "last_active": "2025-12-15 16:03:40+00:00"
+   },
+   {
+    "user": "paulo-caldas",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 334.0,
+    "last_active": "2026-01-16 09:43:26+00:00"
+   },
+   {
+    "user": "nadineloepfe",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 316.0,
+    "last_active": "2026-02-03 15:39:35+00:00"
+   },
+   {
+    "user": "chelleswf",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 315.0,
+    "last_active": "2026-02-04 15:06:10+00:00"
+   },
+   {
+    "user": "konstantinabl",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 5,
+    "days_since_active": 313.0,
+    "last_active": "2026-02-06 16:09:40+00:00"
+   },
+   {
+    "user": "olsentorfinn",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 292.0,
+    "last_active": "2026-02-27 17:15:42+00:00"
+   },
+   {
+    "user": "acuarica",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 287.0,
+    "last_active": "2026-03-04 21:25:35+00:00"
+   },
+   {
+    "user": "sebtiem",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 278.0,
+    "last_active": "2026-03-13 16:02:21+00:00"
+   },
+   {
+    "user": "lukelee-sl",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 6,
+    "days_since_active": 275.0,
+    "last_active": "2026-03-16 14:33:42+00:00"
+   },
+   {
+    "user": "HGraphPunks",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 264.0,
+    "last_active": "2026-03-27 15:30:38+00:00"
+   },
+   {
+    "user": "Toktar",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": 259.0,
+    "last_active": "2026-04-01 17:35:25+00:00"
+   },
+   {
+    "user": "0xivanov",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 11,
+    "days_since_active": 245.0,
+    "last_active": "2026-04-15 13:08:37+00:00"
+   },
+   {
+    "user": "Evdokia-Georgieva",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 240.0,
+    "last_active": "2026-04-20 11:33:07+00:00"
+   },
+   {
+    "user": "prajeeta15",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 234.0,
+    "last_active": "2026-04-26 19:26:50+00:00"
+   },
+   {
+    "user": "misiek-blocky",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 226.0,
+    "last_active": "2026-05-04 08:03:04+00:00"
+   },
+   {
+    "user": "Akshat8510",
+    "highest_role": "committer",
+    "roles": "committer, triage",
+    "repos_held": 5,
+    "days_since_active": 222.0,
+    "last_active": "2026-05-08 23:19:32+00:00"
+   },
+   {
+    "user": "0x-ds",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 219.0,
+    "last_active": "2026-05-11 17:27:05+00:00"
+   },
+   {
+    "user": "venilinvasilev",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 11,
+    "days_since_active": 204.0,
+    "last_active": "2026-05-26 04:33:13+00:00"
+   },
+   {
+    "user": "mariodimitrovv",
+    "highest_role": "committer",
+    "roles": "committer, triage",
+    "repos_held": 10,
+    "days_since_active": 198.0,
+    "last_active": "2026-06-01 12:02:38+00:00"
+   },
+   {
+    "user": "ty-swirldslabs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 197.0,
+    "last_active": "2026-06-02 16:33:20+00:00"
+   },
+   {
+    "user": "shezaan-hashgraph",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 181.0,
+    "last_active": "2026-06-18 15:43:51+00:00"
+   },
+   {
+    "user": "tech0priyanshu",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 5,
+    "days_since_active": 177.0,
+    "last_active": "2026-06-23 03:14:29+00:00"
+   },
+   {
+    "user": "devmab",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 168.0,
+    "last_active": "2026-07-01 06:09:39+00:00"
+   },
+   {
+    "user": "cliffclick",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 168.0,
+    "last_active": "2026-07-01 17:08:16+00:00"
+   },
+   {
+    "user": "quiet-node",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 167.0,
+    "last_active": "2026-07-02 20:54:46+00:00"
+   },
+   {
+    "user": "matevszm",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 166.0,
+    "last_active": "2026-07-03 10:57:02+00:00"
+   },
+   {
+    "user": "simzzz",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 163.0,
+    "last_active": "2026-07-06 17:49:04+00:00"
+   },
+   {
+    "user": "mahmoudian1",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 163.0,
+    "last_active": "2026-07-06 19:32:11+00:00"
+   },
+   {
+    "user": "rozekmichal",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 160.0,
+    "last_active": "2026-07-09 07:29:23+00:00"
+   },
+   {
+    "user": "cheese-cakee",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 155.0,
+    "last_active": "2026-07-14 21:25:51+00:00"
+   },
+   {
+    "user": "gsstoykov",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 12,
+    "days_since_active": 148.0,
+    "last_active": "2026-07-21 15:20:07+00:00"
+   },
+   {
+    "user": "ivaylonikolov7",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 11,
+    "days_since_active": 146.0,
+    "last_active": "2026-07-23 10:50:16+00:00"
+   },
+   {
+    "user": "a-saksena",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 13,
+    "days_since_active": 145.0,
+    "last_active": "2026-07-24 22:12:02+00:00"
+   },
+   {
+    "user": "ElijahLynn",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 141.0,
+    "last_active": "2026-07-28 23:46:55+00:00"
+   },
+   {
+    "user": "Daniel-K-Ivanov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 106.0,
+    "last_active": "2026-09-01 08:06:41+00:00"
+   },
+   {
+    "user": "rbair23",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 8,
+    "days_since_active": 106.0,
+    "last_active": "2026-09-01 15:03:49+00:00"
+   },
+   {
+    "user": "MilanWR",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": 105.0,
+    "last_active": "2026-09-02 16:00:33+00:00"
+   },
+   {
+    "user": "Mark-Swirlds",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 105.0,
+    "last_active": "2026-09-02 23:58:52+00:00"
+   },
+   {
+    "user": "piotrswierzy",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 105.0,
+    "last_active": "2026-09-02 15:55:08+00:00"
+   },
+   {
+    "user": "Grigorov-Georgi",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 104.0,
+    "last_active": "2026-09-03 11:39:39+00:00"
+   },
+   {
+    "user": "lbaird",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 5,
+    "days_since_active": 99.0,
+    "last_active": "2026-09-08 14:01:29+00:00"
+   },
+   {
+    "user": "Abhijeet2409",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 1,
+    "days_since_active": 98.0,
+    "last_active": "2026-09-09 12:56:42+00:00"
+   },
+   {
+    "user": "jasuwienas",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 93.0,
+    "last_active": "2026-09-14 07:45:00+00:00"
+   },
+   {
+    "user": "BartoszSolkaBD",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 89.0,
+    "last_active": "2026-09-18 11:50:05+00:00"
+   },
+   {
+    "user": "lpetrovic05",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 83.0,
+    "last_active": "2026-09-24 11:21:29+00:00"
+   },
+   {
+    "user": "itsbrandondev",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 6,
+    "days_since_active": 83.0,
+    "last_active": "2026-09-24 19:30:05+00:00"
+   },
+   {
+    "user": "theekrystallee",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 3,
+    "days_since_active": 82.0,
+    "last_active": "2026-09-25 17:42:55+00:00"
+   },
+   {
+    "user": "parvninama",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 75.0,
+    "last_active": "2026-10-02 13:10:52+00:00"
+   },
+   {
+    "user": "pratyay85",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 75.0,
+    "last_active": "2026-10-02 05:21:41+00:00"
+   },
+   {
+    "user": "kfbr",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 75.0,
+    "last_active": "2026-10-02 17:38:07+00:00"
+   },
+   {
+    "user": "lukasz-hashgraph",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 3,
+    "days_since_active": 70.0,
+    "last_active": "2026-10-07 20:07:20+00:00"
+   },
+   {
+    "user": "RaphaelMessian",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 70.0,
+    "last_active": "2026-10-07 15:32:07+00:00"
+   },
+   {
+    "user": "boris-bonin",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 5,
+    "days_since_active": 65.0,
+    "last_active": "2026-10-12 07:53:43+00:00"
+   },
+   {
+    "user": "SimiHunjan",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 18,
+    "days_since_active": 57.0,
+    "last_active": "2026-10-20 22:19:14+00:00"
+   },
+   {
+    "user": "andrewb1269",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 12,
+    "days_since_active": 56.0,
+    "last_active": "2026-10-21 15:35:49+00:00"
+   },
+   {
+    "user": "mmyslblocky",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": 55.0,
+    "last_active": "2026-10-22 15:05:58+00:00"
+   },
+   {
+    "user": "diogper",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 55.0,
+    "last_active": "2026-10-22 09:32:15+00:00"
+   },
+   {
+    "user": "dalvizu",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 54.0,
+    "last_active": "2026-10-24 04:02:41+00:00"
+   },
+   {
+    "user": "tmctl",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 44.0,
+    "last_active": "2026-11-02 18:42:40+00:00"
+   },
+   {
+    "user": "tomzhenghedera",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 42.0,
+    "last_active": "2026-11-04 04:21:43+00:00"
+   },
+   {
+    "user": "rwalworth",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer, triage",
+    "repos_held": 12,
+    "days_since_active": 40.0,
+    "last_active": "2026-11-06 20:33:29+00:00"
+   },
+   {
+    "user": "Mounil2005",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 39.0,
+    "last_active": "2026-11-07 21:25:44+00:00"
+   },
+   {
+    "user": "bootcodes",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 37.0,
+    "last_active": "2026-11-09 07:04:55+00:00"
+   },
+   {
+    "user": "allison-hashgraph",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 36.0,
+    "last_active": "2026-11-10 16:42:28+00:00"
+   },
+   {
+    "user": "agadzhalov",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 6,
+    "days_since_active": 36.0,
+    "last_active": "2026-11-10 12:10:44+00:00"
+   },
+   {
+    "user": "radkomih",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 35.0,
+    "last_active": "2026-11-11 08:32:22+00:00"
+   }
+  ],
+  "365d": [
+   {
+    "user": "daniela-barbosa",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "ashcherbakov",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "artemkaaas",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 4,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "christinaharter",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "minyu66",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "izik",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "harasz",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "hartm",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "thelinuxfoundation",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "sentx-dev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "seanbohan",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "ramkumar-sankar",
+    "highest_role": "triage",
+    "roles": "triage",
+    "repos_held": 4,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "evelynlwong",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "drgorb",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 3,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "davidwboswell",
+    "highest_role": "maintainer",
+    "roles": "maintainer",
+    "repos_held": 1,
+    "days_since_active": null,
+    "last_active": null
+   },
+   {
+    "user": "publu",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2590.0,
+    "last_active": "2019-11-14 01:27:38+00:00"
+   },
+   {
+    "user": "lucashenning",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2122.0,
+    "last_active": "2021-02-24 00:29:27+00:00"
+   },
+   {
+    "user": "H-Bart",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2104.0,
+    "last_active": "2021-03-13 19:05:21+00:00"
+   },
+   {
+    "user": "RECDeFi",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2018.0,
+    "last_active": "2021-06-07 19:52:03+00:00"
+   },
+   {
+    "user": "donaldthibeau",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 2018.0,
+    "last_active": "2021-06-07 18:28:48+00:00"
+   },
+   {
+    "user": "gerbert-vandenberghe",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1933.0,
+    "last_active": "2021-08-31 10:08:59+00:00"
+   },
+   {
+    "user": "chung-chao",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1927.0,
+    "last_active": "2021-09-06 04:23:10+00:00"
+   },
+   {
+    "user": "tim-mchale",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1910.0,
+    "last_active": "2021-09-23 18:04:31+00:00"
+   },
+   {
+    "user": "danielnorkin",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1891.0,
+    "last_active": "2021-10-12 21:33:56+00:00"
+   },
+   {
+    "user": "cacampbell",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1889.0,
+    "last_active": "2021-10-15 01:10:37+00:00"
+   },
+   {
+    "user": "jayv80",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1822.0,
+    "last_active": "2021-12-20 22:33:44+00:00"
+   },
+   {
+    "user": "superboo",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1709.0,
+    "last_active": "2022-04-12 20:11:31+00:00"
+   },
+   {
+    "user": "paulatcalaxy",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1695.0,
+    "last_active": "2022-04-26 21:50:21+00:00"
+   },
+   {
+    "user": "cijujohn",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1661.0,
+    "last_active": "2022-05-30 14:18:20+00:00"
+   },
+   {
+    "user": "scalemaildev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1639.0,
+    "last_active": "2022-06-22 00:12:48+00:00"
+   },
+   {
+    "user": "anighanta",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1638.0,
+    "last_active": "2022-06-22 14:32:58+00:00"
+   },
+   {
+    "user": "som-web23",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1601.0,
+    "last_active": "2022-07-29 14:42:41+00:00"
+   },
+   {
+    "user": "failfmi",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1598.0,
+    "last_active": "2022-08-01 19:31:11+00:00"
+   },
+   {
+    "user": "raykhoaza",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1596.0,
+    "last_active": "2022-08-04 00:12:12+00:00"
+   },
+   {
+    "user": "statop",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1560.0,
+    "last_active": "2022-09-08 15:15:26+00:00"
+   },
+   {
+    "user": "Cooper-Kunz",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1513.0,
+    "last_active": "2022-10-25 13:51:08+00:00"
+   },
+   {
+    "user": "janaakhterov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1510.0,
+    "last_active": "2022-10-28 21:26:24+00:00"
+   },
+   {
+    "user": "rocketmay",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 1413.0,
+    "last_active": "2023-02-03 01:56:23+00:00"
+   },
+   {
+    "user": "dimitar-dinev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1350.0,
+    "last_active": "2023-04-06 15:35:59+00:00"
+   },
+   {
+    "user": "sam-at-luther",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1274.0,
+    "last_active": "2023-06-21 14:10:18+00:00"
+   },
+   {
+    "user": "anvabr",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1266.0,
+    "last_active": "2023-06-29 14:16:07+00:00"
+   },
+   {
+    "user": "soharang",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1140.0,
+    "last_active": "2023-11-02 08:56:29+00:00"
+   },
+   {
+    "user": "qnswirlds",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1105.0,
+    "last_active": "2023-12-07 14:08:50+00:00"
+   },
+   {
+    "user": "Diegoescalonaro",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 3,
+    "days_since_active": 1084.0,
+    "last_active": "2023-12-28 09:55:57+00:00"
+   },
+   {
+    "user": "nickpoorman",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 1008.0,
+    "last_active": "2024-03-13 16:23:23+00:00"
+   },
+   {
+    "user": "fessmm",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 972.0,
+    "last_active": "2024-04-18 17:08:42+00:00"
+   },
+   {
+    "user": "Ashe-Oro",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 889.0,
+    "last_active": "2024-07-10 15:05:17+00:00"
+   },
+   {
+    "user": "justin-atwell",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 833.0,
+    "last_active": "2024-09-04 14:32:35+00:00"
+   },
+   {
+    "user": "jascks",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 806.0,
+    "last_active": "2024-10-01 20:03:15+00:00"
+   },
+   {
+    "user": "anastasiya-kovaliova",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 776.0,
+    "last_active": "2024-10-31 15:58:20+00:00"
+   },
+   {
+    "user": "litt3",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 765.0,
+    "last_active": "2024-11-11 16:39:12+00:00"
+   },
+   {
+    "user": "ebadiere",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 761.0,
+    "last_active": "2024-11-15 14:39:58+00:00"
+   },
+   {
+    "user": "victor-yanev",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 727.0,
+    "last_active": "2024-12-19 09:03:19+00:00"
+   },
+   {
+    "user": "tannerjfco",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 678.0,
+    "last_active": "2025-02-06 18:09:28+00:00"
+   },
+   {
+    "user": "david-bakin-sl",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 671.0,
+    "last_active": "2025-02-13 18:22:06+00:00"
+   },
+   {
+    "user": "thomas-swirlds-labs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 15:24:11+00:00"
+   },
+   {
+    "user": "povolev15",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 14:26:57+00:00"
+   },
+   {
+    "user": "mattp-swirldslabs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 18:07:39+00:00"
+   },
+   {
+    "user": "iwsimon",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 650.0,
+    "last_active": "2025-03-06 15:58:47+00:00"
+   },
+   {
+    "user": "Sheng-Long",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 623.0,
+    "last_active": "2025-04-02 22:52:09+00:00"
+   },
+   {
+    "user": "sumanair",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 618.0,
+    "last_active": "2025-04-07 13:37:23+00:00"
+   },
+   {
+    "user": "RickyLB",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 610.0,
+    "last_active": "2025-04-16 00:04:42+00:00"
+   },
+   {
+    "user": "CMiville42",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 602.0,
+    "last_active": "2025-04-23 18:28:44+00:00"
+   },
+   {
+    "user": "bguiz",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 597.0,
+    "last_active": "2025-04-28 06:11:20+00:00"
+   },
+   {
+    "user": "matteriben",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 586.0,
+    "last_active": "2025-05-09 16:05:30+00:00"
+   },
+   {
+    "user": "isavov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 586.0,
+    "last_active": "2025-05-09 17:19:42+00:00"
+   },
+   {
+    "user": "justynspooner",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 581.0,
+    "last_active": "2025-05-14 09:51:37+00:00"
+   },
+   {
+    "user": "kenthejr",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 567.0,
+    "last_active": "2025-05-28 21:00:44+00:00"
+   },
+   {
+    "user": "ChangoBuitrago",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 547.0,
+    "last_active": "2025-06-17 22:20:57+00:00"
+   },
+   {
+    "user": "MiroslavGatsanoga",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 524.0,
+    "last_active": "2025-07-10 11:34:20+00:00"
+   },
+   {
+    "user": "vtronkov",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 509.0,
+    "last_active": "2025-07-25 09:19:44+00:00"
+   },
+   {
+    "user": "mehcode",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 494.0,
+    "last_active": "2025-08-10 03:00:09+00:00"
+   },
+   {
+    "user": "mwb-al",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 3,
+    "days_since_active": 490.0,
+    "last_active": "2025-08-13 10:56:59+00:00"
+   },
+   {
+    "user": "bubo",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 482.0,
+    "last_active": "2025-08-21 14:01:43+00:00"
+   },
+   {
+    "user": "teacoat",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 478.0,
+    "last_active": "2025-08-25 19:37:12+00:00"
+   },
+   {
+    "user": "Perseverance",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 471.0,
+    "last_active": "2025-09-01 16:31:25+00:00"
+   },
+   {
+    "user": "sergmetelin",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 2,
+    "days_since_active": 449.0,
+    "last_active": "2025-09-23 15:24:56+00:00"
+   },
+   {
+    "user": "AliNik4n",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 2,
+    "days_since_active": 442.0,
+    "last_active": "2025-09-30 15:48:44+00:00"
+   },
+   {
+    "user": "se7enarianelabs",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 4,
+    "days_since_active": 436.0,
+    "last_active": "2025-10-06 11:14:12+00:00"
+   },
+   {
+    "user": "littletarzan",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 411.0,
+    "last_active": "2025-10-31 16:42:34+00:00"
+   },
+   {
+    "user": "gregscullard",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 404.0,
+    "last_active": "2025-11-07 11:37:23+00:00"
+   },
+   {
+    "user": "bugbytesinc",
+    "highest_role": "committer",
+    "roles": "committer",
+    "repos_held": 1,
+    "days_since_active": 375.0,
+    "last_active": "2025-12-06 18:19:11+00:00"
+   },
+   {
+    "user": "KononovAndrey",
+    "highest_role": "maintainer",
+    "roles": "committer, maintainer",
+    "repos_held": 4,
+    "days_since_active": 366.0,
+    "last_active": "2025-12-15 16:03:40+00:00"
+   }
+  ]
+ },
+ "group": "Coverage & risk",
+ "macro": "Governance"
+}

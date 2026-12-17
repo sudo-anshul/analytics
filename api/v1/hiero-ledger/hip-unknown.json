@@ -1,0 +1,75 @@
+{
+ "id": "hip-unknown",
+ "title": "Unknown HIP numbers (review)",
+ "description": "References to numbers absent from the spec inventory \u2014 typically HIP numbers assigned to in-flight proposals whose spec file has not merged yet, legacy pre-migration numbers, or the occasional false positive. Kept for review instead of being counted.",
+ "source": "hip_unknown_references.csv",
+ "columns": [
+  {
+   "key": "hip",
+   "label": "number",
+   "description": "The HIP specification number this evidence reference is for."
+  },
+  {
+   "key": "repo",
+   "label": "repository",
+   "description": "The repository this evidence reference is for."
+  },
+  {
+   "key": "pr_number",
+   "label": "PR",
+   "description": "The pull request number that provides evidence for this HIP."
+  },
+  {
+   "key": "pr_title",
+   "label": "PR title",
+   "description": "The title of the pull request providing evidence for this HIP."
+  },
+  {
+   "key": "snippet",
+   "label": "matched text",
+   "description": "A short text excerpt from the PR title, body, or description that matched the HIP reference pattern."
+  }
+ ],
+ "rows": [
+  {
+   "hip": 1183,
+   "repo": "hiero-ledger/sdk-collaboration-hub",
+   "pr_number": 135,
+   "pr_title": "docs: Add HIP-1081 Block Node SDK Design Document",
+   "snippet": "137) \u2014 On-chain Block Node registry - [HIP-1183: hinTS Threshold Signature Scheme](http"
+  },
+  {
+   "hip": 1023,
+   "repo": "hiero-ledger/hiero-sdk-rust",
+   "pr_number": 907,
+   "pr_title": "feat: Add auto set for auto_renew_account",
+   "snippet": "feat/hip-1023"
+  },
+  {
+   "hip": 879,
+   "repo": "hiero-ledger/hiero-consensus-node",
+   "pr_number": 25061,
+   "pr_title": "fix: signature requirements and other improvements (HIP-1299 and HIP-869)",
+   "snippet": "NodeCreate` signature requirements per `HIP-879` and `HIP-1299` and updates protobuf do"
+  },
+  {
+   "hip": 432,
+   "repo": "hiero-ledger/hiero-sdk-java",
+   "pr_number": 2123,
+   "pr_title": "HIP-423: Long Term Scheduled Transactions",
+   "snippet": "2105-hip-432-Long-Term-Scheduled-Transactions"
+  },
+  {
+   "hip": 432,
+   "repo": "hiero-ledger/hiero-sdk-swift",
+   "pr_number": 417,
+   "pr_title": "`HIP-432`: Long Term Scheduled Transaction",
+   "snippet": "`HIP-432`: Long Term Scheduled Transaction"
+  }
+ ],
+ "row_count": 5,
+ "generated_at": "2026-12-17T04:11:44.778171+00:00",
+ "stale": false,
+ "group": "Evidence",
+ "macro": "HIPs"
+}

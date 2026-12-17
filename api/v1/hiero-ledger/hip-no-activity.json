@@ -1,0 +1,68 @@
+{
+ "id": "hip-no-activity",
+ "title": "Approved, no implementation PRs found",
+ "description": "Approved or accepted specs created in the Hiero era (since September 2024) with zero referencing PRs anywhere, newest first. Older approved specs are deliberately excluded: the sweep cannot see pre-era implementation history, so the claim would be unreliable \u2014 they remain visible in the governance board's Approved column.",
+ "source": "hip_approved_no_activity.csv",
+ "columns": [
+  {
+   "key": "hip",
+   "label": "HIP",
+   "format": "hip",
+   "description": "The HIP specification number, e.g., 'HIP-1200'."
+  },
+  {
+   "key": "hip_title",
+   "label": "title",
+   "description": "The title of the HIP specification as defined in its frontmatter."
+  },
+  {
+   "key": "hip_status",
+   "label": "spec status",
+   "format": "status",
+   "description": "The current status of the HIP: Draft, Review, Last Call, Approved, Accepted, Final, Active, or Retired."
+  },
+  {
+   "key": "hip_created",
+   "label": "spec created",
+   "format": "date",
+   "description": "The date this HIP specification was created, as recorded in its frontmatter."
+  }
+ ],
+ "rows": [
+  {
+   "hip": 1495,
+   "hip_title": "Kubernetes-Native Consensus Node Deployment",
+   "hip_status": "Approved",
+   "hip_created": "2026-05-01"
+  },
+  {
+   "hip": 1494,
+   "hip_title": "Consensus Node Deployment Package Specification",
+   "hip_status": "Approved",
+   "hip_created": "2026-05-07"
+  },
+  {
+   "hip": 1448,
+   "hip_title": "Simple Event Broadcast",
+   "hip_status": "Approved",
+   "hip_created": "2025-10-01"
+  },
+  {
+   "hip": 1126,
+   "hip_title": "Delete Allowance without Token Association",
+   "hip_status": "Accepted",
+   "hip_created": "2025-02-17"
+  },
+  {
+   "hip": 1049,
+   "hip_title": "Deleted flag in ConsensusGetTopic",
+   "hip_status": "Accepted",
+   "hip_created": "2024-09-19"
+  }
+ ],
+ "row_count": 5,
+ "generated_at": "2026-12-17T04:11:44.783306+00:00",
+ "stale": false,
+ "group": "What is left to do",
+ "macro": "HIPs"
+}

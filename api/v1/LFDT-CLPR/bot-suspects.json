@@ -1,0 +1,24 @@
+{
+ "id": "bot-suspects",
+ "title": "Bot suspects (review)",
+ "description": "Contributor logins is_bot_login() does not exclude, but that trip a weaker automation signal \u2014 one of 'automation', 'actions', 'service', 'auto', 'svc', 'ci', or 'bot' appearing as a whole segment of the login (e.g. 'hiero-automation'), never glued onto a longer word. These stay counted as people everywhere else on this dashboard; a maintainer confirming one is automation adds it to BOT_LOGINS, confirming one is a real person adds it to bot_suspect_dismissals.yaml so it stops reappearing. False positives can still happen (a login segment that just happens to be 'ci', say) but should be rare.",
+ "source": "bot_suspects.csv",
+ "columns": [
+  {
+   "key": "login",
+   "label": "Login",
+   "description": "The unique GitHub login identifying a contributor. Used to track all activity attributed to this person."
+  },
+  {
+   "key": "signal",
+   "label": "Signal matched",
+   "description": "A weak automation signal found in the login. Triggers bot suspects review: matches patterns like 'automation', 'actions', 'service', 'auto', 'svc', 'ci', or 'bot' as a whole segment."
+  }
+ ],
+ "rows": [],
+ "row_count": 0,
+ "generated_at": "2026-12-17T04:15:50.169415+00:00",
+ "stale": false,
+ "group": "Bot suspects (review)",
+ "macro": "Contributors"
+}

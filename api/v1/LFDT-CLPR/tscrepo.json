@@ -1,0 +1,64 @@
+{
+ "id": "tscrepo",
+ "title": "TSC activity by repo",
+ "description": "For TSC members with activity, which repos they work in and the role they hold there.",
+ "source": "tsc_activity_by_repo.csv",
+ "columns": [
+  {
+   "key": "account",
+   "label": "member",
+   "description": "The TSC member's GitHub login."
+  },
+  {
+   "key": "repo",
+   "label": "repo",
+   "description": "The repository name."
+  },
+  {
+   "key": "repo_role",
+   "label": "role here",
+   "description": "The governance role this member holds in this repository."
+  },
+  {
+   "key": "prs_opened",
+   "label": "PRs",
+   "description": "Pull requests opened by this member in this repository."
+  },
+  {
+   "key": "reviews_given",
+   "label": "reviews",
+   "description": "Pull request reviews submitted by this member in this repository."
+  },
+  {
+   "key": "merges_done",
+   "label": "merges",
+   "description": "Pull requests merged by this member in this repository."
+  },
+  {
+   "key": "issues_opened",
+   "label": "issues",
+   "description": "Issues opened by this member in this repository."
+  },
+  {
+   "key": "labels_applied",
+   "label": "labels",
+   "description": "Labels applied by this member in this repository."
+  },
+  {
+   "key": "last_active",
+   "label": "last active",
+   "description": "The most recent date this member had activity in this repository."
+  }
+ ],
+ "rows": [],
+ "row_count": 0,
+ "generated_at": "2026-12-17T04:15:54.069532+00:00",
+ "stale": false,
+ "periods": {
+  "7d": [],
+  "30d": [],
+  "365d": []
+ },
+ "group": "Teams & TSC",
+ "macro": "Governance"
+}

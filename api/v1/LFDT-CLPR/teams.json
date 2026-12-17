@@ -1,0 +1,506 @@
+{
+ "id": "teams",
+ "title": "Team activity overview",
+ "description": "Each governance team's size, how many members have activity in the selected period, and its active or quiet status. Teams with no activity in that period are listed first.",
+ "source": "team_activity_summary.csv",
+ "columns": [
+  {
+   "key": "team",
+   "label": "team",
+   "description": "The governance team name."
+  },
+  {
+   "key": "members",
+   "label": "members",
+   "description": "Total members of this team."
+  },
+  {
+   "key": "active_members",
+   "label": "active",
+   "description": "Members with activity within the selected period."
+  },
+  {
+   "key": "status",
+   "label": "status",
+   "description": "Whether this team is active or quiet in the selected period."
+  },
+  {
+   "key": "days_since_active",
+   "label": "days since active",
+   "format": "number",
+   "description": "Days since this team's last recorded activity."
+  },
+  {
+   "key": "prs_opened",
+   "label": "PRs",
+   "description": "Pull requests opened by active team members in the selected period."
+  },
+  {
+   "key": "reviews_given",
+   "label": "reviews",
+   "description": "Pull request reviews submitted by active team members in the selected period."
+  },
+  {
+   "key": "merges_done",
+   "label": "merges",
+   "description": "Pull requests merged by active team members in the selected period."
+  },
+  {
+   "key": "issues_opened",
+   "label": "issues",
+   "description": "Issues opened by active team members in the selected period."
+  },
+  {
+   "key": "labels_applied",
+   "label": "labels",
+   "description": "Labels applied by active team members in the selected period."
+  }
+ ],
+ "rows": [
+  {
+   "team": "lfdt-staff",
+   "members": 3,
+   "active_members": 2,
+   "status": "active",
+   "days_since_active": 30,
+   "prs_opened": 16,
+   "reviews_given": 19,
+   "merges_done": 20,
+   "issues_opened": 9,
+   "labels_applied": 13
+  },
+  {
+   "team": "clpr-e2e-committers",
+   "members": 6,
+   "active_members": 1,
+   "status": "active",
+   "days_since_active": 12,
+   "prs_opened": 9,
+   "reviews_given": 13,
+   "merges_done": 7,
+   "issues_opened": 17,
+   "labels_applied": 16
+  },
+  {
+   "team": "clpr-endpoint-committers",
+   "members": 5,
+   "active_members": 2,
+   "status": "active",
+   "days_since_active": 12,
+   "prs_opened": 9,
+   "reviews_given": 17,
+   "merges_done": 7,
+   "issues_opened": 17,
+   "labels_applied": 16
+  },
+  {
+   "team": "clpr-maintainers",
+   "members": 3,
+   "active_members": 2,
+   "status": "active",
+   "days_since_active": 12,
+   "prs_opened": 16,
+   "reviews_given": 18,
+   "merges_done": 8,
+   "issues_opened": 22,
+   "labels_applied": 20
+  },
+  {
+   "team": "clpr-release-engineers",
+   "members": 5,
+   "active_members": 1,
+   "status": "active",
+   "days_since_active": 12,
+   "prs_opened": 9,
+   "reviews_given": 13,
+   "merges_done": 7,
+   "issues_opened": 17,
+   "labels_applied": 16
+  },
+  {
+   "team": "clpr-website-committers",
+   "members": 2,
+   "active_members": 2,
+   "status": "active",
+   "days_since_active": 12,
+   "prs_opened": 13,
+   "reviews_given": 19,
+   "merges_done": 15,
+   "issues_opened": 17,
+   "labels_applied": 16
+  },
+  {
+   "team": "security-maintainers",
+   "members": 3,
+   "active_members": 1,
+   "status": "active",
+   "days_since_active": 12,
+   "prs_opened": 9,
+   "reviews_given": 13,
+   "merges_done": 7,
+   "issues_opened": 17,
+   "labels_applied": 16
+  },
+  {
+   "team": "clpr-smart-contracts-committers",
+   "members": 10,
+   "active_members": 6,
+   "status": "active",
+   "days_since_active": 6,
+   "prs_opened": 11,
+   "reviews_given": 38,
+   "merges_done": 7,
+   "issues_opened": 21,
+   "labels_applied": 20
+  },
+  {
+   "team": "clpr-spec-committers",
+   "members": 7,
+   "active_members": 7,
+   "status": "active",
+   "days_since_active": 6,
+   "prs_opened": 11,
+   "reviews_given": 42,
+   "merges_done": 7,
+   "issues_opened": 21,
+   "labels_applied": 20
+  }
+ ],
+ "row_count": 9,
+ "generated_at": "2026-12-17T04:15:54.065878+00:00",
+ "stale": false,
+ "periods": {
+  "7d": [
+   {
+    "team": "lfdt-staff",
+    "members": 3,
+    "active_members": 0,
+    "status": "quiet",
+    "days_since_active": 30,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0
+   },
+   {
+    "team": "clpr-e2e-committers",
+    "members": 6,
+    "active_members": 0,
+    "status": "quiet",
+    "days_since_active": 12,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0
+   },
+   {
+    "team": "clpr-endpoint-committers",
+    "members": 5,
+    "active_members": 0,
+    "status": "quiet",
+    "days_since_active": 12,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0
+   },
+   {
+    "team": "clpr-maintainers",
+    "members": 3,
+    "active_members": 0,
+    "status": "quiet",
+    "days_since_active": 12,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0
+   },
+   {
+    "team": "clpr-release-engineers",
+    "members": 5,
+    "active_members": 0,
+    "status": "quiet",
+    "days_since_active": 12,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0
+   },
+   {
+    "team": "clpr-website-committers",
+    "members": 2,
+    "active_members": 0,
+    "status": "quiet",
+    "days_since_active": 12,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0
+   },
+   {
+    "team": "security-maintainers",
+    "members": 3,
+    "active_members": 0,
+    "status": "quiet",
+    "days_since_active": 12,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0
+   },
+   {
+    "team": "clpr-smart-contracts-committers",
+    "members": 10,
+    "active_members": 3,
+    "status": "active",
+    "days_since_active": 6,
+    "prs_opened": 0,
+    "reviews_given": 5,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0
+   },
+   {
+    "team": "clpr-spec-committers",
+    "members": 7,
+    "active_members": 3,
+    "status": "active",
+    "days_since_active": 6,
+    "prs_opened": 0,
+    "reviews_given": 5,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0
+   }
+  ],
+  "30d": [
+   {
+    "team": "lfdt-staff",
+    "members": 3,
+    "active_members": 1,
+    "status": "active",
+    "days_since_active": 30,
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0
+   },
+   {
+    "team": "clpr-e2e-committers",
+    "members": 6,
+    "active_members": 1,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 1,
+    "reviews_given": 3,
+    "merges_done": 3,
+    "issues_opened": 12,
+    "labels_applied": 13
+   },
+   {
+    "team": "clpr-endpoint-committers",
+    "members": 5,
+    "active_members": 1,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 1,
+    "reviews_given": 3,
+    "merges_done": 3,
+    "issues_opened": 12,
+    "labels_applied": 13
+   },
+   {
+    "team": "clpr-maintainers",
+    "members": 3,
+    "active_members": 2,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 3,
+    "reviews_given": 3,
+    "merges_done": 3,
+    "issues_opened": 12,
+    "labels_applied": 13
+   },
+   {
+    "team": "clpr-release-engineers",
+    "members": 5,
+    "active_members": 1,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 1,
+    "reviews_given": 3,
+    "merges_done": 3,
+    "issues_opened": 12,
+    "labels_applied": 13
+   },
+   {
+    "team": "clpr-website-committers",
+    "members": 2,
+    "active_members": 2,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 2,
+    "reviews_given": 8,
+    "merges_done": 7,
+    "issues_opened": 12,
+    "labels_applied": 13
+   },
+   {
+    "team": "security-maintainers",
+    "members": 3,
+    "active_members": 1,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 1,
+    "reviews_given": 3,
+    "merges_done": 3,
+    "issues_opened": 12,
+    "labels_applied": 13
+   },
+   {
+    "team": "clpr-smart-contracts-committers",
+    "members": 10,
+    "active_members": 6,
+    "status": "active",
+    "days_since_active": 6,
+    "prs_opened": 1,
+    "reviews_given": 13,
+    "merges_done": 3,
+    "issues_opened": 14,
+    "labels_applied": 17
+   },
+   {
+    "team": "clpr-spec-committers",
+    "members": 7,
+    "active_members": 6,
+    "status": "active",
+    "days_since_active": 6,
+    "prs_opened": 1,
+    "reviews_given": 13,
+    "merges_done": 3,
+    "issues_opened": 14,
+    "labels_applied": 17
+   }
+  ],
+  "365d": [
+   {
+    "team": "lfdt-staff",
+    "members": 3,
+    "active_members": 2,
+    "status": "active",
+    "days_since_active": 30,
+    "prs_opened": 16,
+    "reviews_given": 19,
+    "merges_done": 20,
+    "issues_opened": 9,
+    "labels_applied": 13
+   },
+   {
+    "team": "clpr-e2e-committers",
+    "members": 6,
+    "active_members": 1,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 9,
+    "reviews_given": 13,
+    "merges_done": 7,
+    "issues_opened": 17,
+    "labels_applied": 16
+   },
+   {
+    "team": "clpr-endpoint-committers",
+    "members": 5,
+    "active_members": 2,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 9,
+    "reviews_given": 17,
+    "merges_done": 7,
+    "issues_opened": 17,
+    "labels_applied": 16
+   },
+   {
+    "team": "clpr-maintainers",
+    "members": 3,
+    "active_members": 2,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 16,
+    "reviews_given": 18,
+    "merges_done": 8,
+    "issues_opened": 22,
+    "labels_applied": 20
+   },
+   {
+    "team": "clpr-release-engineers",
+    "members": 5,
+    "active_members": 1,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 9,
+    "reviews_given": 13,
+    "merges_done": 7,
+    "issues_opened": 17,
+    "labels_applied": 16
+   },
+   {
+    "team": "clpr-website-committers",
+    "members": 2,
+    "active_members": 2,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 13,
+    "reviews_given": 19,
+    "merges_done": 15,
+    "issues_opened": 17,
+    "labels_applied": 16
+   },
+   {
+    "team": "security-maintainers",
+    "members": 3,
+    "active_members": 1,
+    "status": "active",
+    "days_since_active": 12,
+    "prs_opened": 9,
+    "reviews_given": 13,
+    "merges_done": 7,
+    "issues_opened": 17,
+    "labels_applied": 16
+   },
+   {
+    "team": "clpr-smart-contracts-committers",
+    "members": 10,
+    "active_members": 6,
+    "status": "active",
+    "days_since_active": 6,
+    "prs_opened": 11,
+    "reviews_given": 38,
+    "merges_done": 7,
+    "issues_opened": 21,
+    "labels_applied": 20
+   },
+   {
+    "team": "clpr-spec-committers",
+    "members": 7,
+    "active_members": 7,
+    "status": "active",
+    "days_since_active": 6,
+    "prs_opened": 11,
+    "reviews_given": 42,
+    "merges_done": 7,
+    "issues_opened": 21,
+    "labels_applied": 20
+   }
+  ]
+ },
+ "group": "Teams & TSC",
+ "macro": "Governance"
+}

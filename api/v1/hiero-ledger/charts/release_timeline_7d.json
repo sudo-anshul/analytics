@@ -1,0 +1,92 @@
+{
+ "schema_version": 1,
+ "id": "release_timeline_7d",
+ "kind": "events",
+ "org": "hiero-ledger",
+ "source": "release_timeline.csv",
+ "metric": "releases",
+ "unit": "Published releases",
+ "population": "Each published GitHub release, by repository and publication time (UTC). Drafts are excluded; prereleases are marked. Repositories with no release in the window are not shown.",
+ "dimensions": [
+  "repo",
+  "type"
+ ],
+ "category": {
+  "key": "repo",
+  "label": "Repository"
+ },
+ "label": {
+  "key": "tag_name",
+  "label": "Tag"
+ },
+ "types": [
+  {
+   "key": "release",
+   "label": "Release",
+   "color": "var(--chart-2)"
+  },
+  {
+   "key": "prerelease",
+   "label": "Prerelease",
+   "color": "var(--chart-1)"
+  }
+ ],
+ "categories": [
+  "hiero-mirror-node",
+  "hiero-json-rpc-relay",
+  "hiero-sdk-js",
+  "hiero-sdk-tck",
+  "solo"
+ ],
+ "window": {
+  "kind": "trailing",
+  "days": 7,
+  "end": "2026-12-17T04:09:56.755823+00:00"
+ },
+ "rows": [
+  {
+   "repo": "hiero-json-rpc-relay",
+   "time": "2026-12-11T11:30:33Z",
+   "tag_name": "v0.83.1",
+   "type": "release"
+  },
+  {
+   "repo": "hiero-mirror-node",
+   "time": "2026-12-14T17:17:39Z",
+   "tag_name": "v0.169.0-rc1",
+   "type": "prerelease"
+  },
+  {
+   "repo": "hiero-mirror-node",
+   "time": "2026-12-14T21:41:19Z",
+   "tag_name": "v0.169.0-rc2",
+   "type": "prerelease"
+  },
+  {
+   "repo": "hiero-sdk-js",
+   "time": "2026-12-15T12:44:48Z",
+   "tag_name": "v2.92.0-beta.1",
+   "type": "prerelease"
+  },
+  {
+   "repo": "solo",
+   "time": "2026-12-15T14:54:55Z",
+   "tag_name": "v0.101.0",
+   "type": "release"
+  },
+  {
+   "repo": "hiero-sdk-tck",
+   "time": "2026-12-16T13:07:12Z",
+   "tag_name": "v0.14.1",
+   "type": "release"
+  },
+  {
+   "repo": "hiero-mirror-node",
+   "time": "2026-12-17T02:25:18Z",
+   "tag_name": "v0.169.0-rc3",
+   "type": "prerelease"
+  }
+ ],
+ "generated_at": "2026-12-17T04:09:56.755823+00:00",
+ "stale": false
+}

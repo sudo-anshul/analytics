@@ -1,0 +1,205 @@
+{
+ "note": "The 25 highest six-month scores are shown first; search or show all to see every row. Stronger colour means a higher score; the scale lists each shade's range, and every cell states its exact value.",
+ "methodology": [
+  "Start from the contributor activity matrix (weighted monthly scores, bots excluded).",
+  "Map each contributor to an organisation via the affiliations file; drop those with no organisation.",
+  "Sum the contributors' monthly scores within each organisation.",
+  "Rank organisations by total and colour each cell by its monthly score."
+ ],
+ "schema_version": 1,
+ "id": "org_activity_heatmap",
+ "kind": "matrix",
+ "org": "hiero-ledger",
+ "source": "org_activity_heatmap.csv",
+ "metric": "weighted_activity",
+ "unit": "Weighted monthly activity score",
+ "population": "A weighted score, not a count: issues \u00d72, reviews \u00d73, prs created \u00d73, prs merged \u00d72. Other activity (comments, labels) is not scored. Columns are the last 6 complete calendar months (UTC); the current month is excluded. Bots are excluded. Each person counts toward their curated employer; people with no curated affiliation are excluded.",
+ "dimensions": [
+  "organisation",
+  "column"
+ ],
+ "row": {
+  "key": "organisation",
+  "label": "Organisation"
+ },
+ "sublabel": null,
+ "total": {
+  "key": "activity score",
+  "label": "Six-month score"
+ },
+ "columns": [
+  {
+   "key": "2026-06",
+   "label": "2026-06"
+  },
+  {
+   "key": "2026-07",
+   "label": "2026-07"
+  },
+  {
+   "key": "2026-08",
+   "label": "2026-08"
+  },
+  {
+   "key": "2026-09",
+   "label": "2026-09"
+  },
+  {
+   "key": "2026-10",
+   "label": "2026-10"
+  },
+  {
+   "key": "2026-11",
+   "label": "2026-11"
+  }
+ ],
+ "value_label": "Weighted activity score",
+ "scale": {
+  "min": 0,
+  "max": 9561,
+  "steps": 5
+ },
+ "missing": null,
+ "avatars": false,
+ "top_n": 25,
+ "value_format": "integer",
+ "window": {
+  "kind": "snapshot",
+  "days": null,
+  "end": "2026-12-17T04:08:58.890371+00:00"
+ },
+ "rows": [
+  {
+   "organisation": "Hashgraph",
+   "activity score": 49850,
+   "2026-06": 8594,
+   "2026-07": 8530,
+   "2026-08": 7953,
+   "2026-09": 6176,
+   "2026-10": 9561,
+   "2026-11": 9036
+  },
+  {
+   "organisation": "Independent",
+   "activity score": 21365,
+   "2026-06": 2678,
+   "2026-07": 3181,
+   "2026-08": 3498,
+   "2026-09": 3844,
+   "2026-10": 4720,
+   "2026-11": 3444
+  },
+  {
+   "organisation": "LimeChain",
+   "activity score": 16434,
+   "2026-06": 1964,
+   "2026-07": 2600,
+   "2026-08": 2308,
+   "2026-09": 2649,
+   "2026-10": 3267,
+   "2026-11": 3646
+  },
+  {
+   "organisation": "OpenElements",
+   "activity score": 2622,
+   "2026-06": 295,
+   "2026-07": 272,
+   "2026-08": 407,
+   "2026-09": 417,
+   "2026-10": 650,
+   "2026-11": 581
+  },
+  {
+   "organisation": "DevLabs",
+   "activity score": 957,
+   "2026-06": 132,
+   "2026-07": 187,
+   "2026-08": 85,
+   "2026-09": 147,
+   "2026-10": 224,
+   "2026-11": 182
+  },
+  {
+   "organisation": "DSR Corporation",
+   "activity score": 577,
+   "2026-06": 97,
+   "2026-07": 119,
+   "2026-08": 3,
+   "2026-09": 75,
+   "2026-10": 162,
+   "2026-11": 121
+  },
+  {
+   "organisation": "Linux Foundation",
+   "activity score": 516,
+   "2026-06": 140,
+   "2026-07": 81,
+   "2026-08": 117,
+   "2026-09": 132,
+   "2026-10": 16,
+   "2026-11": 30
+  },
+  {
+   "organisation": "Onepiece Software",
+   "activity score": 464,
+   "2026-06": 118,
+   "2026-07": 69,
+   "2026-08": 84,
+   "2026-09": 72,
+   "2026-10": 38,
+   "2026-11": 83
+  },
+  {
+   "organisation": "BlockyDevs",
+   "activity score": 233,
+   "2026-06": 115,
+   "2026-07": 92,
+   "2026-08": 3,
+   "2026-09": 18,
+   "2026-10": 5,
+   "2026-11": 0
+  },
+  {
+   "organisation": "Hashgraph Online",
+   "activity score": 40,
+   "2026-06": 7,
+   "2026-07": 0,
+   "2026-08": 8,
+   "2026-09": 13,
+   "2026-10": 9,
+   "2026-11": 3
+  },
+  {
+   "organisation": "Hedera",
+   "activity score": 21,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 15,
+   "2026-09": 3,
+   "2026-10": 0,
+   "2026-11": 3
+  },
+  {
+   "organisation": "8bees",
+   "activity score": 14,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 11,
+   "2026-09": 3,
+   "2026-10": 0,
+   "2026-11": 0
+  },
+  {
+   "organisation": "Hgraph",
+   "activity score": 3,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 3,
+   "2026-10": 0,
+   "2026-11": 0
+  }
+ ],
+ "generated_at": "2026-12-17T04:08:58.890371+00:00",
+ "stale": false
+}

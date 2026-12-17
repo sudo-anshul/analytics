@@ -1,0 +1,418 @@
+{
+ "id": "repoactivity",
+ "title": "Repository activity \u2014 permission-holders by role",
+ "description": "One row per repo: how many maintainers, committers and triage hold it, how many are active in the selected period, and activity split by role. Sorted by activity within that period. 'actions' = PRs + reviews + merges + issues + labels, summed.",
+ "source": "repo_activity_overview.csv",
+ "columns": [
+  {
+   "key": "repo",
+   "label": "repo",
+   "description": "The repository name, as known to the governance config."
+  },
+  {
+   "key": "maintainers",
+   "label": "maintainers",
+   "format": "number",
+   "description": "Total maintainers with access to this repository, regardless of recent activity."
+  },
+  {
+   "key": "committers",
+   "label": "committers",
+   "format": "number",
+   "description": "Total committers with write access to this repository."
+  },
+  {
+   "key": "triage",
+   "label": "triage",
+   "format": "number",
+   "description": "Total users granted the triage role on this repository."
+  },
+  {
+   "key": "active_recent",
+   "label": "active",
+   "format": "number",
+   "description": "Permission-holders active in this repository within the selected period."
+  },
+  {
+   "key": "maintainer_actions_recent",
+   "label": "maint. actions",
+   "format": "number",
+   "description": "Tracked actions (PRs, reviews, merges, issues, labels) by active maintainers in the selected period."
+  },
+  {
+   "key": "committer_actions_recent",
+   "label": "comm. actions",
+   "format": "number",
+   "description": "Tracked actions (PRs, reviews, merges, issues, labels) by active committers in the selected period."
+  },
+  {
+   "key": "triage_actions_recent",
+   "label": "triage actions",
+   "format": "number",
+   "description": "Tracked actions (PRs, reviews, merges, issues, labels) by active triage holders in the selected period."
+  },
+  {
+   "key": "actions_recent",
+   "label": "actions",
+   "format": "number",
+   "description": "All tracked actions in this repository within the selected period, summed across roles."
+  },
+  {
+   "key": "last_active",
+   "label": "last active",
+   "format": "date",
+   "description": "The most recent date any permission-holder had activity in this repository."
+  }
+ ],
+ "rows": [
+  {
+   "repo": "clpr-spec",
+   "maintainers": 3,
+   "committers": 6,
+   "triage": 6,
+   "active_recent": 6,
+   "maintainer_actions_recent": 36,
+   "committer_actions_recent": 27,
+   "triage_actions_recent": 0,
+   "actions_recent": 63,
+   "last_active": "2026-12-10 17:24:43+00:00"
+  },
+  {
+   "repo": "clpr-website",
+   "maintainers": 3,
+   "committers": 7,
+   "triage": 0,
+   "active_recent": 3,
+   "maintainer_actions_recent": 6,
+   "committer_actions_recent": 18,
+   "triage_actions_recent": 0,
+   "actions_recent": 24,
+   "last_active": "2026-12-03 13:06:10+00:00"
+  },
+  {
+   "repo": "governance",
+   "maintainers": 3,
+   "committers": 0,
+   "triage": 0,
+   "active_recent": 2,
+   "maintainer_actions_recent": 24,
+   "committer_actions_recent": 0,
+   "triage_actions_recent": 0,
+   "actions_recent": 24,
+   "last_active": "2026-11-16 16:44:59+00:00"
+  },
+  {
+   "repo": "clpr-smart-contracts",
+   "maintainers": 3,
+   "committers": 15,
+   "triage": 0,
+   "active_recent": 5,
+   "maintainer_actions_recent": 6,
+   "committer_actions_recent": 8,
+   "triage_actions_recent": 0,
+   "actions_recent": 14,
+   "last_active": "2026-11-06 19:27:10+00:00"
+  },
+  {
+   "repo": "clpr-endpoint",
+   "maintainers": 3,
+   "committers": 10,
+   "triage": 0,
+   "active_recent": 3,
+   "maintainer_actions_recent": 5,
+   "committer_actions_recent": 4,
+   "triage_actions_recent": 0,
+   "actions_recent": 9,
+   "last_active": "2026-11-06 18:47:04+00:00"
+  },
+  {
+   "repo": ".github",
+   "maintainers": 3,
+   "committers": 0,
+   "triage": 0,
+   "active_recent": 2,
+   "maintainer_actions_recent": 7,
+   "committer_actions_recent": 0,
+   "triage_actions_recent": 0,
+   "actions_recent": 7,
+   "last_active": "2026-11-23 15:09:19+00:00"
+  },
+  {
+   "repo": "clpr-e2e",
+   "maintainers": 3,
+   "committers": 24,
+   "triage": 0,
+   "active_recent": 0,
+   "maintainer_actions_recent": 0,
+   "committer_actions_recent": 0,
+   "triage_actions_recent": 0,
+   "actions_recent": 0,
+   "last_active": null
+  }
+ ],
+ "row_count": 7,
+ "generated_at": "2026-12-17T04:15:53.750925+00:00",
+ "stale": false,
+ "periods": {
+  "7d": [
+   {
+    "repo": "clpr-spec",
+    "maintainers": 3,
+    "committers": 6,
+    "triage": 6,
+    "active_recent": 3,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 5,
+    "triage_actions_recent": 0,
+    "actions_recent": 5,
+    "last_active": "2026-12-10 17:24:43+00:00"
+   },
+   {
+    "repo": "clpr-e2e",
+    "maintainers": 3,
+    "committers": 24,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": null
+   },
+   {
+    "repo": ".github",
+    "maintainers": 3,
+    "committers": 0,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-11-23 15:09:19+00:00"
+   },
+   {
+    "repo": "clpr-endpoint",
+    "maintainers": 3,
+    "committers": 10,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-11-06 18:47:04+00:00"
+   },
+   {
+    "repo": "clpr-smart-contracts",
+    "maintainers": 3,
+    "committers": 15,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-11-06 19:27:10+00:00"
+   },
+   {
+    "repo": "clpr-website",
+    "maintainers": 3,
+    "committers": 7,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-12-03 13:06:10+00:00"
+   },
+   {
+    "repo": "governance",
+    "maintainers": 3,
+    "committers": 0,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-11-16 16:44:59+00:00"
+   }
+  ],
+  "30d": [
+   {
+    "repo": "clpr-spec",
+    "maintainers": 3,
+    "committers": 6,
+    "triage": 6,
+    "active_recent": 6,
+    "maintainer_actions_recent": 28,
+    "committer_actions_recent": 16,
+    "triage_actions_recent": 0,
+    "actions_recent": 44,
+    "last_active": "2026-12-10 17:24:43+00:00"
+   },
+   {
+    "repo": "clpr-website",
+    "maintainers": 3,
+    "committers": 7,
+    "triage": 0,
+    "active_recent": 3,
+    "maintainer_actions_recent": 3,
+    "committer_actions_recent": 10,
+    "triage_actions_recent": 0,
+    "actions_recent": 13,
+    "last_active": "2026-12-03 13:06:10+00:00"
+   },
+   {
+    "repo": ".github",
+    "maintainers": 3,
+    "committers": 0,
+    "triage": 0,
+    "active_recent": 2,
+    "maintainer_actions_recent": 3,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 3,
+    "last_active": "2026-11-23 15:09:19+00:00"
+   },
+   {
+    "repo": "clpr-endpoint",
+    "maintainers": 3,
+    "committers": 10,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-11-06 18:47:04+00:00"
+   },
+   {
+    "repo": "clpr-e2e",
+    "maintainers": 3,
+    "committers": 24,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": null
+   },
+   {
+    "repo": "clpr-smart-contracts",
+    "maintainers": 3,
+    "committers": 15,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-11-06 19:27:10+00:00"
+   },
+   {
+    "repo": "governance",
+    "maintainers": 3,
+    "committers": 0,
+    "triage": 0,
+    "active_recent": 1,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-11-16 16:44:59+00:00"
+   }
+  ],
+  "365d": [
+   {
+    "repo": "clpr-spec",
+    "maintainers": 3,
+    "committers": 6,
+    "triage": 6,
+    "active_recent": 6,
+    "maintainer_actions_recent": 36,
+    "committer_actions_recent": 27,
+    "triage_actions_recent": 0,
+    "actions_recent": 63,
+    "last_active": "2026-12-10 17:24:43+00:00"
+   },
+   {
+    "repo": "clpr-website",
+    "maintainers": 3,
+    "committers": 7,
+    "triage": 0,
+    "active_recent": 3,
+    "maintainer_actions_recent": 6,
+    "committer_actions_recent": 18,
+    "triage_actions_recent": 0,
+    "actions_recent": 24,
+    "last_active": "2026-12-03 13:06:10+00:00"
+   },
+   {
+    "repo": "governance",
+    "maintainers": 3,
+    "committers": 0,
+    "triage": 0,
+    "active_recent": 2,
+    "maintainer_actions_recent": 24,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 24,
+    "last_active": "2026-11-16 16:44:59+00:00"
+   },
+   {
+    "repo": "clpr-smart-contracts",
+    "maintainers": 3,
+    "committers": 15,
+    "triage": 0,
+    "active_recent": 5,
+    "maintainer_actions_recent": 6,
+    "committer_actions_recent": 8,
+    "triage_actions_recent": 0,
+    "actions_recent": 14,
+    "last_active": "2026-11-06 19:27:10+00:00"
+   },
+   {
+    "repo": "clpr-endpoint",
+    "maintainers": 3,
+    "committers": 10,
+    "triage": 0,
+    "active_recent": 3,
+    "maintainer_actions_recent": 5,
+    "committer_actions_recent": 4,
+    "triage_actions_recent": 0,
+    "actions_recent": 9,
+    "last_active": "2026-11-06 18:47:04+00:00"
+   },
+   {
+    "repo": ".github",
+    "maintainers": 3,
+    "committers": 0,
+    "triage": 0,
+    "active_recent": 2,
+    "maintainer_actions_recent": 7,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 7,
+    "last_active": "2026-11-23 15:09:19+00:00"
+   },
+   {
+    "repo": "clpr-e2e",
+    "maintainers": 3,
+    "committers": 24,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": null
+   }
+  ]
+ },
+ "group": "Coverage & risk",
+ "macro": "Governance"
+}

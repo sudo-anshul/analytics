@@ -1,0 +1,299 @@
+{
+ "id": "ci-health-matrix",
+ "kind": "ci_health_matrix",
+ "group": "CI health",
+ "title": "CI health matrix",
+ "description": "Repository-level CI health checks sorted worst-first by fail count, then review count, then repository name. Pass and na do not affect repo priority. Click a fail or review cell to inspect the supporting evidence.",
+ "badge": "7 repositories",
+ "source": "ci_health_checks.csv",
+ "row_header": "Repository",
+ "columns": [
+  {
+   "key": "actions_sha_pinned",
+   "label": "Actions SHA Pinned",
+   "band": "actions"
+  },
+  {
+   "key": "explicit_permissions",
+   "label": "Explicit Permissions",
+   "band": "permissions"
+  },
+  {
+   "key": "repository_security_configuration",
+   "label": "Security Config",
+   "band": "repository"
+  },
+  {
+   "key": "dependabot_ecosystems",
+   "label": "Dependabot Ecosystems",
+   "band": "dependabot"
+  }
+ ],
+ "bands": [
+  {
+   "label": "Actions",
+   "span": 1
+  },
+  {
+   "label": "Permissions",
+   "span": 1
+  },
+  {
+   "label": "Repository",
+   "span": 1
+  },
+  {
+   "label": "Dependabot",
+   "span": 1
+  }
+ ],
+ "rows": [
+  {
+   "key": "LFDT-CLPR/clpr-website",
+   "label": "LFDT-CLPR/clpr-website",
+   "cells": [
+    {
+     "key": "actions_sha_pinned",
+     "label": "Actions SHA Pinned",
+     "status": "fail",
+     "evidence": "Found 9 GitHub Actions reference(s) that are not pinned to a full commit SHA: actions/checkout@v7, actions/checkout@v7, actions/setup-node@v4, actions/checkout@v7, actions/setup-node@v4, actions/checkout@v7, actions/setup-node@v4, actions/github-script@v7, actions/github-script@v7",
+     "location": ".github/workflows/dco.yml:18; .github/workflows/explainer.yml:19; .github/workflows/explainer.yml:20; .github/workflows/site-policy.yml:19; .github/workflows/site-policy.yml:20; .github/workflows/upstream-watch.yml:24; .github/workflows/upstream-watch.yml:25; .github/workflows/upstream-watch.yml:46; .github/workflows/upstream-watch.yml:62"
+    },
+    {
+     "key": "explicit_permissions",
+     "label": "Explicit Permissions",
+     "status": "pass",
+     "evidence": "All 4 workflow(s) have explicit GitHub Actions permissions coverage.",
+     "location": ".github/workflows/dco.yml:10; .github/workflows/explainer.yml:12; .github/workflows/site-policy.yml:12; .github/workflows/upstream-watch.yml:14"
+    },
+    {
+     "key": "repository_security_configuration",
+     "label": "Security Config",
+     "status": "review",
+     "evidence": "wiki=True, issues=True, discussions=False, projects=True, web_commit_signoff_required=True. web commit sign-off enabled; DCO workflow detected: dco.yml; CodeQL workflow not detected.",
+     "location": ".github/workflows/dco.yml"
+    },
+    {
+     "key": "dependabot_ecosystems",
+     "label": "Dependabot Ecosystems",
+     "status": "fail",
+     "evidence": "config: No Dependabot config found, but manifests exist for: github-actions, npm.",
+     "location": ".github/dependabot.yml"
+    }
+   ]
+  },
+  {
+   "key": "LFDT-CLPR/clpr-endpoint",
+   "label": "LFDT-CLPR/clpr-endpoint",
+   "cells": [
+    {
+     "key": "actions_sha_pinned",
+     "label": "Actions SHA Pinned",
+     "status": "pass",
+     "evidence": "All GitHub Actions are pinned to full commit SHAs.",
+     "location": ""
+    },
+    {
+     "key": "explicit_permissions",
+     "label": "Explicit Permissions",
+     "status": "pass",
+     "evidence": "All 2 workflow(s) have explicit GitHub Actions permissions coverage.",
+     "location": ".github/workflows/200-flow-pr-checks.yaml:20; .github/workflows/200-flow-pr-formatting.yaml:15"
+    },
+    {
+     "key": "repository_security_configuration",
+     "label": "Security Config",
+     "status": "review",
+     "evidence": "wiki=True, issues=True, discussions=False, projects=True, web_commit_signoff_required=True. web commit sign-off enabled; DCO workflow not detected; CodeQL workflow not detected.",
+     "location": ""
+    },
+    {
+     "key": "dependabot_ecosystems",
+     "label": "Dependabot Ecosystems",
+     "status": "fail",
+     "evidence": "docker: Not declared in Dependabot, but manifests exist: Dockerfile.\ngithub-actions: Declared in Dependabot; manifests: .github/workflows/200-flow-pr-checks.yaml, .github/workflows/200-flow-pr-formatting.yaml.\ngradle: Not declared in Dependabot, but manifests exist: build.gradle.kts.",
+     "location": "Dockerfile; .github/workflows/200-flow-pr-checks.yaml; .github/workflows/200-flow-pr-formatting.yaml; build.gradle.kts"
+    }
+   ]
+  },
+  {
+   "key": "LFDT-CLPR/clpr-smart-contracts",
+   "label": "LFDT-CLPR/clpr-smart-contracts",
+   "cells": [
+    {
+     "key": "actions_sha_pinned",
+     "label": "Actions SHA Pinned",
+     "status": "pass",
+     "evidence": "All GitHub Actions are pinned to full commit SHAs.",
+     "location": ""
+    },
+    {
+     "key": "explicit_permissions",
+     "label": "Explicit Permissions",
+     "status": "pass",
+     "evidence": "All 4 workflow(s) have explicit GitHub Actions permissions coverage.",
+     "location": ".github/workflows/600-flow-pull-request-checks.yaml:16; .github/workflows/601-flow-pull-request-formatting.yaml:19; .github/workflows/604-flow-gas-benchmark.yaml:13; .github/workflows/605-flow-slither-scan.yaml:17"
+    },
+    {
+     "key": "repository_security_configuration",
+     "label": "Security Config",
+     "status": "review",
+     "evidence": "wiki=True, issues=True, discussions=False, projects=True, web_commit_signoff_required=True. web commit sign-off enabled; DCO workflow not detected; CodeQL workflow not detected.",
+     "location": ""
+    },
+    {
+     "key": "dependabot_ecosystems",
+     "label": "Dependabot Ecosystems",
+     "status": "fail",
+     "evidence": "github-actions: Declared in Dependabot; manifests: .github/workflows/600-flow-pull-request-checks.yaml, .github/workflows/601-flow-pull-request-formatting.yaml, .github/workflows/604-flow-gas-benchmark.yaml, .github/workflows/605-flow-slither-scan.yaml.\nnpm: Not declared in Dependabot, but manifests exist: package.json.",
+     "location": ".github/workflows/600-flow-pull-request-checks.yaml; .github/workflows/601-flow-pull-request-formatting.yaml; .github/workflows/604-flow-gas-benchmark.yaml; .github/workflows/605-flow-slither-scan.yaml; package.json"
+    }
+   ]
+  },
+  {
+   "key": "LFDT-CLPR/.github",
+   "label": "LFDT-CLPR/.github",
+   "cells": [
+    {
+     "key": "actions_sha_pinned",
+     "label": "Actions SHA Pinned",
+     "status": "na",
+     "evidence": "Repository has no GitHub Actions workflows.",
+     "location": ""
+    },
+    {
+     "key": "explicit_permissions",
+     "label": "Explicit Permissions",
+     "status": "na",
+     "evidence": "Repository has no GitHub Actions workflows.",
+     "location": ""
+    },
+    {
+     "key": "repository_security_configuration",
+     "label": "Security Config",
+     "status": "review",
+     "evidence": "wiki=True, issues=True, discussions=False, projects=True, web_commit_signoff_required=True. web commit sign-off enabled; DCO workflow not detected; CodeQL workflow not detected.",
+     "location": ""
+    },
+    {
+     "key": "dependabot_ecosystems",
+     "label": "Dependabot Ecosystems",
+     "status": "na",
+     "evidence": "No supported ecosystem manifests and no Dependabot config.",
+     "location": ""
+    }
+   ]
+  },
+  {
+   "key": "LFDT-CLPR/clpr-e2e",
+   "label": "LFDT-CLPR/clpr-e2e",
+   "cells": [
+    {
+     "key": "actions_sha_pinned",
+     "label": "Actions SHA Pinned",
+     "status": "na",
+     "evidence": "Repository has no GitHub Actions workflows.",
+     "location": ""
+    },
+    {
+     "key": "explicit_permissions",
+     "label": "Explicit Permissions",
+     "status": "na",
+     "evidence": "Repository has no GitHub Actions workflows.",
+     "location": ""
+    },
+    {
+     "key": "repository_security_configuration",
+     "label": "Security Config",
+     "status": "review",
+     "evidence": "wiki=True, issues=True, discussions=False, projects=True, web_commit_signoff_required=True. web commit sign-off enabled; DCO workflow not detected; CodeQL workflow not detected.",
+     "location": ""
+    },
+    {
+     "key": "dependabot_ecosystems",
+     "label": "Dependabot Ecosystems",
+     "status": "na",
+     "evidence": "No supported ecosystem manifests and no Dependabot config.",
+     "location": ""
+    }
+   ]
+  },
+  {
+   "key": "LFDT-CLPR/clpr-spec",
+   "label": "LFDT-CLPR/clpr-spec",
+   "cells": [
+    {
+     "key": "actions_sha_pinned",
+     "label": "Actions SHA Pinned",
+     "status": "na",
+     "evidence": "Repository has no GitHub Actions workflows.",
+     "location": ""
+    },
+    {
+     "key": "explicit_permissions",
+     "label": "Explicit Permissions",
+     "status": "na",
+     "evidence": "Repository has no GitHub Actions workflows.",
+     "location": ""
+    },
+    {
+     "key": "repository_security_configuration",
+     "label": "Security Config",
+     "status": "review",
+     "evidence": "wiki=True, issues=True, discussions=True, projects=True, web_commit_signoff_required=True. web commit sign-off enabled; DCO workflow not detected; CodeQL workflow not detected.",
+     "location": ""
+    },
+    {
+     "key": "dependabot_ecosystems",
+     "label": "Dependabot Ecosystems",
+     "status": "na",
+     "evidence": "No supported ecosystem manifests and no Dependabot config.",
+     "location": ""
+    }
+   ]
+  },
+  {
+   "key": "LFDT-CLPR/governance",
+   "label": "LFDT-CLPR/governance",
+   "cells": [
+    {
+     "key": "actions_sha_pinned",
+     "label": "Actions SHA Pinned",
+     "status": "na",
+     "evidence": "Repository has no GitHub Actions workflows.",
+     "location": ""
+    },
+    {
+     "key": "explicit_permissions",
+     "label": "Explicit Permissions",
+     "status": "na",
+     "evidence": "Repository has no GitHub Actions workflows.",
+     "location": ""
+    },
+    {
+     "key": "repository_security_configuration",
+     "label": "Security Config",
+     "status": "review",
+     "evidence": "wiki=True, issues=True, discussions=False, projects=True, web_commit_signoff_required=True. web commit sign-off enabled; DCO workflow not detected; CodeQL workflow not detected.",
+     "location": ""
+    },
+    {
+     "key": "dependabot_ecosystems",
+     "label": "Dependabot Ecosystems",
+     "status": "na",
+     "evidence": "No supported ecosystem manifests and no Dependabot config.",
+     "location": ""
+    }
+   ]
+  }
+ ],
+ "filters": [
+  "pass",
+  "fail",
+  "review",
+  "na"
+ ],
+ "macro": "Security & scorecards",
+ "generated_at": "2026-12-17T04:16:01.717259+00:00",
+ "stale": false
+}

@@ -1,0 +1,62 @@
+{
+ "id": "loadshare",
+ "title": "Who carries the review load",
+ "description": "For each repo, the share of review+merge work in the selected period done by the single busiest person who can merge \u2014 committer or maintainer. 'top role' is whether the busiest is a committer or maintainer; 'top %' is their share, 'top-2 %' the top two combined. Highest concentration first; repos with under 20 review+merge actions in the selected period are omitted.",
+ "source": "review_load_share.csv",
+ "columns": [
+  {
+   "key": "repo",
+   "label": "repo",
+   "description": "The repository name."
+  },
+  {
+   "key": "top_carrier",
+   "label": "top carrier",
+   "description": "The user carrying the most review+merge work in this repository within the selected period."
+  },
+  {
+   "key": "top_role",
+   "label": "top role",
+   "description": "Whether the busiest carrier is a maintainer or committer."
+  },
+  {
+   "key": "top_pct",
+   "label": "top %",
+   "format": "percent",
+   "description": "Share of review+merge work in this repository within the selected period done by the busiest person."
+  },
+  {
+   "key": "top2_pct",
+   "label": "top-2 %",
+   "format": "percent",
+   "description": "Combined share of review+merge work done by the two busiest carriers in this repository."
+  }
+ ],
+ "rows": [
+  {
+   "repo": "clpr-spec",
+   "top_carrier": "tinker-michaelj",
+   "top_role": "committer",
+   "top_pct": 33,
+   "top2_pct": 52
+  }
+ ],
+ "row_count": 1,
+ "generated_at": "2026-12-17T04:15:53.763020+00:00",
+ "stale": false,
+ "periods": {
+  "7d": [],
+  "30d": [],
+  "365d": [
+   {
+    "repo": "clpr-spec",
+    "top_carrier": "tinker-michaelj",
+    "top_role": "committer",
+    "top_pct": 33,
+    "top2_pct": 52
+   }
+  ]
+ },
+ "group": "Coverage & risk",
+ "macro": "Governance"
+}

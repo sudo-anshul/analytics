@@ -1,0 +1,106 @@
+{
+ "id": "release-staleness",
+ "title": "Release staleness by repo",
+ "description": "Every repo in the org, whether or not it has ever released \u2014 a repo with no releases still gets a row, ranked maximally stale, rather than being silently absent. See the glossary below for what 'staleness_ratio' and 'pace' mean.",
+ "source": "release_repo_summary.csv",
+ "columns": [
+  {
+   "key": "repo",
+   "label": "repo",
+   "description": "The repository name."
+  },
+  {
+   "key": "latest_release",
+   "label": "latest release",
+   "format": "date",
+   "description": "The most recent GitHub Release date for this repository."
+  },
+  {
+   "key": "days_since_last_release",
+   "label": "days since",
+   "format": "number",
+   "description": "Number of days since the latest release. A blank value means no release has been recorded."
+  },
+  {
+   "key": "median_gap_days",
+   "label": "typical gap (days)",
+   "format": "number",
+   "description": "Median number of days between consecutive releases for this repository."
+  },
+  {
+   "key": "staleness_ratio",
+   "label": "overdue vs. own pace",
+   "format": "number",
+   "description": "Ratio of days since last release divided by the repo's own median gap. Above 1 means currently past typical pace; below 1 means on schedule. This is relative to the repo's own history, not a fixed threshold."
+  },
+  {
+   "key": "staleness_bucket",
+   "label": "pace",
+   "format": "staleness",
+   "description": "Staleness category: on pace (1x typical gap), watch (1-3x typical gap), overdue (3x+), never released, or not enough history to judge. This is a relative signal based on the repo's release history."
+  }
+ ],
+ "rows": [
+  {
+   "repo": "LFDT-CLPR/clpr-spec",
+   "latest_release": null,
+   "days_since_last_release": null,
+   "median_gap_days": null,
+   "staleness_ratio": null,
+   "staleness_bucket": "never_released"
+  },
+  {
+   "repo": "LFDT-CLPR/clpr-smart-contracts",
+   "latest_release": null,
+   "days_since_last_release": null,
+   "median_gap_days": null,
+   "staleness_ratio": null,
+   "staleness_bucket": "never_released"
+  },
+  {
+   "repo": "LFDT-CLPR/clpr-endpoint",
+   "latest_release": null,
+   "days_since_last_release": null,
+   "median_gap_days": null,
+   "staleness_ratio": null,
+   "staleness_bucket": "never_released"
+  },
+  {
+   "repo": "LFDT-CLPR/.github",
+   "latest_release": null,
+   "days_since_last_release": null,
+   "median_gap_days": null,
+   "staleness_ratio": null,
+   "staleness_bucket": "never_released"
+  },
+  {
+   "repo": "LFDT-CLPR/governance",
+   "latest_release": null,
+   "days_since_last_release": null,
+   "median_gap_days": null,
+   "staleness_ratio": null,
+   "staleness_bucket": "never_released"
+  },
+  {
+   "repo": "LFDT-CLPR/clpr-e2e",
+   "latest_release": null,
+   "days_since_last_release": null,
+   "median_gap_days": null,
+   "staleness_ratio": null,
+   "staleness_bucket": "never_released"
+  },
+  {
+   "repo": "LFDT-CLPR/clpr-website",
+   "latest_release": null,
+   "days_since_last_release": null,
+   "median_gap_days": null,
+   "staleness_ratio": null,
+   "staleness_bucket": "never_released"
+  }
+ ],
+ "row_count": 7,
+ "generated_at": "2026-12-17T04:15:59.692255+00:00",
+ "stale": false,
+ "group": "Release cadence & staleness",
+ "macro": "Releases"
+}

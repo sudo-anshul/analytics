@@ -1,0 +1,304 @@
+{
+ "id": "affiliations",
+ "title": "Organisation affiliations \u2014 reference",
+ "description": "Reference: each maintainer, the organisation they were mapped to, and how it was decided \u2014 'automated' (the resolver placed them from public signals) or 'manual' (a hand-correction). Status is 'affiliated' (named employer), 'independent' (solo / personal-email only), or 'unknown' (no public signal). To fix a mapping or resolve an unknown, add a row for the login to data/affiliation_overrides.yaml with the reason as a comment (it then survives regeneration and reads 'manual' here), or use 'Suggest a correction' to open an issue on the analytics repo.",
+ "source": "maintainer_affiliations.csv",
+ "columns": [
+  {
+   "key": "login",
+   "label": "maintainer",
+   "description": "The maintainer's GitHub login."
+  },
+  {
+   "key": "organisation",
+   "label": "organisation",
+   "description": "The organisation the maintainer is affiliated with."
+  },
+  {
+   "key": "status",
+   "label": "status",
+   "description": "The status of the maintainer's affiliation."
+  },
+  {
+   "key": "method",
+   "label": "method",
+   "description": "The method used to determine the maintainer's affiliation."
+  }
+ ],
+ "rows": [
+  {
+   "login": "edward-swirldslabs",
+   "organisation": "Hashgraph",
+   "status": "affiliated",
+   "method": "automated"
+  },
+  {
+   "login": "hendrikebbers",
+   "organisation": "Hashgraph",
+   "status": "affiliated",
+   "method": "manual"
+  },
+  {
+   "login": "simihunjan",
+   "organisation": "Hashgraph",
+   "status": "affiliated",
+   "method": "automated"
+  }
+ ],
+ "row_count": 3,
+ "label": "Maintainers",
+ "action": {
+  "url": "https://github.com/hiero-hackers/analytics/issues",
+  "label": "Suggest a correction"
+ },
+ "generated_at": "2026-12-17T04:15:54.146608+00:00",
+ "stale": false,
+ "group": "Organisation diversity",
+ "variants": [
+  {
+   "id": "affiliations",
+   "title": "Maintainer affiliations \u2014 reference",
+   "description": "Reference: each maintainer, the organisation they were mapped to, and how it was decided \u2014 'automated' (the resolver placed them from public signals) or 'manual' (a hand-correction). Status is 'affiliated' (named employer), 'independent' (solo / personal-email only), or 'unknown' (no public signal). To fix a mapping or resolve an unknown, add a row for the login to data/affiliation_overrides.yaml with the reason as a comment (it then survives regeneration and reads 'manual' here), or use 'Suggest a correction' to open an issue on the analytics repo.",
+   "source": "maintainer_affiliations.csv",
+   "columns": [
+    {
+     "key": "login",
+     "label": "maintainer",
+     "description": "The maintainer's GitHub login."
+    },
+    {
+     "key": "organisation",
+     "label": "organisation",
+     "description": "The organisation the maintainer is affiliated with."
+    },
+    {
+     "key": "status",
+     "label": "status",
+     "description": "The status of the maintainer's affiliation."
+    },
+    {
+     "key": "method",
+     "label": "method",
+     "description": "The method used to determine the maintainer's affiliation."
+    }
+   ],
+   "rows": [
+    {
+     "login": "edward-swirldslabs",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "hendrikebbers",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "manual"
+    },
+    {
+     "login": "simihunjan",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    }
+   ],
+   "row_count": 3,
+   "label": "Maintainers",
+   "action": {
+    "url": "https://github.com/hiero-hackers/analytics/issues",
+    "label": "Suggest a correction"
+   },
+   "generated_at": "2026-12-17T04:15:54.146608+00:00",
+   "stale": false
+  },
+  {
+   "id": "committeraffiliations",
+   "title": "Committer affiliations \u2014 reference",
+   "description": "The same reference as the Maintainers tab, for people whose highest role anywhere is committer \u2014 write access, but no maintainer seat in any repository. The two populations are disjoint, so nobody appears in both. Curation coverage is thinner here than for maintainers, so expect more 'unknown' rows; each one resolved makes the committer diversity chart sharper. To fix a mapping or resolve an unknown, add a row for the login to data/affiliation_overrides.yaml with the reason as a comment, or use 'Suggest a correction' to open an issue on the analytics repo.",
+   "source": "committer_affiliations.csv",
+   "columns": [
+    {
+     "key": "login",
+     "label": "committer",
+     "description": "The committer's GitHub login."
+    },
+    {
+     "key": "organisation",
+     "label": "organisation",
+     "description": "The organisation the committer is affiliated with."
+    },
+    {
+     "key": "status",
+     "label": "status",
+     "description": "The status of the committer's affiliation."
+    },
+    {
+     "key": "method",
+     "label": "method",
+     "description": "The method used to determine the committer's affiliation."
+    }
+   ],
+   "rows": [
+    {
+     "login": "andrewb1269",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "ashumahajan",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "bartoszsolkabd",
+     "organisation": "BlockyDevs",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "bootcodes",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "danielmarv",
+     "organisation": "OpenElements",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "diogper",
+     "organisation": "Independent",
+     "status": "independent",
+     "method": "automated"
+    },
+    {
+     "login": "dr20240304",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "emerchant90",
+     "organisation": null,
+     "status": "unknown",
+     "method": "automated"
+    },
+    {
+     "login": "ferparishuertas",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "jasuwienas",
+     "organisation": "Independent",
+     "status": "independent",
+     "method": "automated"
+    },
+    {
+     "login": "jivkokelchev",
+     "organisation": "LimeChain",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "jnels124",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "lukasz-hashgraph",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "mgarbs",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "mhess-swl",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "mxtartaglia-sl",
+     "organisation": null,
+     "status": "unknown",
+     "method": "automated"
+    },
+    {
+     "login": "nathanklick",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "neeharika-sompalli",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "neurone",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "raphaelmessian",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "rbarker-dev",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "rwalworth",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "timo0",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "tinker-michaelj",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    },
+    {
+     "login": "viniciusjssouza",
+     "organisation": "Hashgraph",
+     "status": "affiliated",
+     "method": "automated"
+    }
+   ],
+   "row_count": 25,
+   "label": "Committers",
+   "action": {
+    "url": "https://github.com/hiero-hackers/analytics/issues",
+    "label": "Suggest a correction"
+   },
+   "generated_at": "2026-12-17T04:15:54.161215+00:00",
+   "stale": false
+  }
+ ],
+ "macro": "Governance"
+}
