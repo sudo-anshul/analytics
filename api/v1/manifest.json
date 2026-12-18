@@ -383,10 +383,10 @@
  "issues_url": "https://github.com/hiero-hackers/analytics/issues",
  "wip": true,
  "version": "v1",
- "generated_at": "2026-12-17T04:16:01.820376+00:00",
+ "generated_at": "2026-12-18T01:24:11.099987+00:00",
  "provenance": {
   "git_sha": "dc5b57a",
-  "data_as_of": "2026-12-16T16:29:06+00:00"
+  "data_as_of": "2026-12-18T01:14:09.367255+00:00"
  },
  "orgs": {
   "hiero-ledger": {
@@ -397,7 +397,7 @@
      "id": "profiles",
      "macro": "Contributors",
      "title": "All contributors",
-     "row_count": 1558,
+     "row_count": 1560,
      "path": "hiero-ledger/profiles.json"
     },
     {
@@ -1178,7 +1178,7 @@
      "download": {
       "name": "hip_adoption_funnel.csv",
       "path": "hiero-ledger/hip_adoption_funnel.csv",
-      "generated_at": "2026-12-17T04:11:44.784921+00:00"
+      "generated_at": "2026-12-18T01:22:05.525846+00:00"
      }
     },
     {
@@ -1254,7 +1254,7 @@
      "download": {
       "name": "hip_repo_engagement.csv",
       "path": "hiero-ledger/hip_repo_engagement.csv",
-      "generated_at": "2026-12-17T04:11:44.781154+00:00"
+      "generated_at": "2026-12-18T01:22:05.522374+00:00"
      }
     },
     {
@@ -1548,7 +1548,7 @@
     "Contributors": [
      {
       "label": "contributors",
-      "value": 1558,
+      "value": 1560,
       "note": "Distinct people with any tracked activity in the organisation, all-time. The denominator for every percentage tile on this tab.",
       "methodology": [
        "Collect every tracked activity event: PRs opened, reviews, merges, issues opened, labels applied.",
@@ -1723,7 +1723,7 @@
     },
     "contributors": {
      "path": "hiero-ledger/entities/contributors.json",
-     "count": 1558
+     "count": 1560
     }
    }
   },
@@ -2289,7 +2289,7 @@
      },
      {
       "label": "completed a GFI %",
-      "value": "18%",
+      "value": "35%",
       "note": "The share of contributors who have merged a PR closing an onboarding (good-first-issue) ticket \u2014 the clearest signal that onboarding paths actually convert.",
       "methodology": [
        "Find merged PRs that closed an issue labelled as onboarding-friendly.",
@@ -2773,13 +2773,6 @@
          "interactive": {
           "kind": "categories",
           "path": "LFDT-CLPR/charts/maintainer_pipeline_by_repo_30d.json"
-         }
-        },
-        {
-         "label": "Week",
-         "interactive": {
-          "kind": "categories",
-          "path": "LFDT-CLPR/charts/maintainer_pipeline_by_repo_7d.json"
          }
         }
        ],

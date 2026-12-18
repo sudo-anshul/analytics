@@ -151,13 +151,13 @@
   },
   {
    "bucket": "2026-12",
-   "general_user": 40,
+   "general_user": 43,
    "triage": 4,
    "committer": 34,
    "maintainer": 44,
    "partial": true
   }
  ],
- "generated_at": "2026-12-17T02:10:23.713004+00:00",
+ "generated_at": "2026-12-18T01:16:15.162666+00:00",
  "stale": false
 }

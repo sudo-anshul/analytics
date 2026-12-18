@@ -51,7 +51,7 @@
   }
  ],
  "row_count": 2,
- "generated_at": "2026-12-17T04:15:53.759226+00:00",
+ "generated_at": "2026-12-18T01:24:03.264867+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -128,18 +128,18 @@
     "triage": 0
    },
    {
+    "repo": "governance",
+    "maintainers": 3,
+    "active_maintainers": 0,
+    "committers": 0,
+    "triage": 0
+   },
+   {
     "repo": "clpr-spec",
     "maintainers": 3,
     "active_maintainers": 1,
     "committers": 6,
     "triage": 6
-   },
-   {
-    "repo": "governance",
-    "maintainers": 3,
-    "active_maintainers": 1,
-    "committers": 0,
-    "triage": 0
    }
   ],
   "365d": [
