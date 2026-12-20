@@ -35,7 +35,7 @@
  "window": {
   "kind": "all",
   "days": null,
-  "end": "2026-12-19T01:12:19.337957+00:00"
+  "end": "2026-12-20T01:13:12.870287+00:00"
  },
  "series": [
   {
@@ -252,7 +252,7 @@
   },
   {
    "repo": "hiero-sdk-js",
-   "Unknown": 19,
+   "Unknown": 20,
    "Good First Issue": 3,
    "Beginner": 0,
    "Intermediate": 3,
@@ -355,6 +355,6 @@
    "Advanced": 0
   }
  ],
- "generated_at": "2026-12-19T01:12:19.337957+00:00",
+ "generated_at": "2026-12-20T01:13:12.870287+00:00",
  "stale": false
 }

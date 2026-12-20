@@ -31,8 +31,8 @@
  },
  "window": {
   "kind": "calendar",
-  "first": "2025-12-19",
-  "last": "2026-12-19"
+  "first": "2025-12-20",
+  "last": "2026-12-20"
  },
  "series": [
   {
@@ -64,7 +64,7 @@
  "details": [],
  "rows": [
   {
-   "bucket": "2025-12-19",
+   "bucket": "2025-12-20",
    "unknown": 0,
    "gfi": 0,
    "beginner": 0,
@@ -73,116 +73,116 @@
    "partial": false
   },
   {
-   "bucket": "2025-12-26",
-   "unknown": 39,
-   "gfi": 7,
+   "bucket": "2025-12-27",
+   "unknown": 22,
+   "gfi": 6,
    "beginner": 0,
-   "intermediate": 6,
+   "intermediate": 5,
    "advanced": 3,
    "partial": false
   },
   {
-   "bucket": "2026-01-02",
-   "unknown": 49,
-   "gfi": 9,
+   "bucket": "2026-01-03",
+   "unknown": 39,
+   "gfi": 8,
    "beginner": 0,
-   "intermediate": 12,
-   "advanced": 2,
+   "intermediate": 14,
+   "advanced": 3,
    "partial": false
   },
   {
-   "bucket": "2026-01-09",
-   "unknown": 126,
-   "gfi": 7,
-   "beginner": 5,
-   "intermediate": 15,
-   "advanced": 7,
-   "partial": false
-  },
-  {
-   "bucket": "2026-01-16",
-   "unknown": 157,
-   "gfi": 7,
-   "beginner": 9,
-   "intermediate": 12,
-   "advanced": 4,
-   "partial": false
-  },
-  {
-   "bucket": "2026-01-23",
-   "unknown": 228,
-   "gfi": 29,
-   "beginner": 9,
+   "bucket": "2026-01-10",
+   "unknown": 115,
+   "gfi": 9,
+   "beginner": 10,
    "intermediate": 15,
    "advanced": 8,
    "partial": false
   },
   {
-   "bucket": "2026-01-30",
-   "unknown": 342,
-   "gfi": 24,
+   "bucket": "2026-01-17",
+   "unknown": 162,
+   "gfi": 11,
+   "beginner": 7,
+   "intermediate": 11,
+   "advanced": 3,
+   "partial": false
+  },
+  {
+   "bucket": "2026-01-24",
+   "unknown": 230,
+   "gfi": 28,
+   "beginner": 12,
+   "intermediate": 21,
+   "advanced": 6,
+   "partial": false
+  },
+  {
+   "bucket": "2026-01-31",
+   "unknown": 338,
+   "gfi": 23,
    "beginner": 19,
-   "intermediate": 19,
-   "advanced": 8,
+   "intermediate": 18,
+   "advanced": 9,
    "partial": false
   },
   {
-   "bucket": "2026-02-06",
-   "unknown": 454,
-   "gfi": 13,
+   "bucket": "2026-02-07",
+   "unknown": 484,
+   "gfi": 12,
    "beginner": 23,
    "intermediate": 26,
    "advanced": 20,
    "partial": false
   },
   {
-   "bucket": "2026-02-13",
+   "bucket": "2026-02-14",
    "unknown": 559,
    "gfi": 11,
    "beginner": 15,
-   "intermediate": 22,
-   "advanced": 16,
+   "intermediate": 24,
+   "advanced": 17,
    "partial": false
   },
   {
-   "bucket": "2026-02-20",
-   "unknown": 570,
-   "gfi": 14,
-   "beginner": 14,
+   "bucket": "2026-02-21",
+   "unknown": 571,
+   "gfi": 17,
+   "beginner": 17,
    "intermediate": 25,
-   "advanced": 15,
-   "partial": false
-  },
-  {
-   "bucket": "2026-02-27",
-   "unknown": 621,
-   "gfi": 12,
-   "beginner": 19,
-   "intermediate": 22,
    "advanced": 14,
    "partial": false
   },
   {
-   "bucket": "2026-03-06",
+   "bucket": "2026-02-28",
+   "unknown": 641,
+   "gfi": 11,
+   "beginner": 19,
+   "intermediate": 21,
+   "advanced": 13,
+   "partial": false
+  },
+  {
+   "bucket": "2026-03-07",
    "unknown": 679,
-   "gfi": 16,
+   "gfi": 17,
    "beginner": 19,
    "intermediate": 17,
-   "advanced": 16,
+   "advanced": 15,
    "partial": false
   },
   {
-   "bucket": "2026-03-13",
-   "unknown": 723,
+   "bucket": "2026-03-14",
+   "unknown": 745,
    "gfi": 17,
-   "beginner": 17,
+   "beginner": 16,
    "intermediate": 17,
    "advanced": 16,
    "partial": false
   },
   {
-   "bucket": "2026-03-20",
-   "unknown": 809,
+   "bucket": "2026-03-21",
+   "unknown": 827,
    "gfi": 13,
    "beginner": 16,
    "intermediate": 16,
@@ -190,125 +190,116 @@
    "partial": false
   },
   {
-   "bucket": "2026-03-27",
-   "unknown": 906,
-   "gfi": 12,
+   "bucket": "2026-03-28",
+   "unknown": 910,
+   "gfi": 11,
    "beginner": 20,
-   "intermediate": 17,
+   "intermediate": 18,
    "advanced": 19,
    "partial": false
   },
   {
-   "bucket": "2026-04-03",
-   "unknown": 938,
-   "gfi": 9,
+   "bucket": "2026-04-04",
+   "unknown": 952,
+   "gfi": 14,
    "beginner": 22,
    "intermediate": 17,
    "advanced": 21,
    "partial": false
   },
   {
-   "bucket": "2026-04-10",
+   "bucket": "2026-04-11",
    "unknown": 1008,
    "gfi": 18,
    "beginner": 20,
-   "intermediate": 23,
-   "advanced": 20,
+   "intermediate": 24,
+   "advanced": 21,
    "partial": false
   },
   {
-   "bucket": "2026-04-17",
-   "unknown": 1055,
+   "bucket": "2026-04-18",
+   "unknown": 1056,
    "gfi": 22,
-   "beginner": 21,
-   "intermediate": 21,
+   "beginner": 26,
+   "intermediate": 22,
    "advanced": 19,
    "partial": false
   },
   {
-   "bucket": "2026-04-24",
-   "unknown": 1075,
+   "bucket": "2026-04-25",
+   "unknown": 1069,
+   "gfi": 17,
+   "beginner": 27,
+   "intermediate": 34,
+   "advanced": 20,
+   "partial": false
+  },
+  {
+   "bucket": "2026-05-02",
+   "unknown": 1083,
    "gfi": 18,
-   "beginner": 25,
-   "intermediate": 31,
-   "advanced": 20,
-   "partial": false
-  },
-  {
-   "bucket": "2026-05-01",
-   "unknown": 1093,
-   "gfi": 17,
-   "beginner": 20,
-   "intermediate": 35,
-   "advanced": 20,
-   "partial": false
-  },
-  {
-   "bucket": "2026-05-08",
-   "unknown": 1136,
-   "gfi": 17,
-   "beginner": 18,
-   "intermediate": 26,
-   "advanced": 16,
-   "partial": false
-  },
-  {
-   "bucket": "2026-05-15",
-   "unknown": 1217,
-   "gfi": 30,
-   "beginner": 35,
-   "intermediate": 37,
-   "advanced": 18,
-   "partial": false
-  },
-  {
-   "bucket": "2026-05-22",
-   "unknown": 1219,
-   "gfi": 28,
-   "beginner": 31,
-   "intermediate": 40,
+   "beginner": 21,
+   "intermediate": 34,
    "advanced": 19,
    "partial": false
   },
   {
-   "bucket": "2026-05-29",
-   "unknown": 1187,
-   "gfi": 22,
-   "beginner": 30,
-   "intermediate": 35,
+   "bucket": "2026-05-09",
+   "unknown": 1152,
+   "gfi": 31,
+   "beginner": 35,
+   "intermediate": 38,
    "advanced": 18,
    "partial": false
   },
   {
-   "bucket": "2026-06-05",
-   "unknown": 1191,
+   "bucket": "2026-05-16",
+   "unknown": 1220,
+   "gfi": 29,
+   "beginner": 34,
+   "intermediate": 38,
+   "advanced": 17,
+   "partial": false
+  },
+  {
+   "bucket": "2026-05-23",
+   "unknown": 1202,
+   "gfi": 26,
+   "beginner": 30,
+   "intermediate": 40,
+   "advanced": 20,
+   "partial": false
+  },
+  {
+   "bucket": "2026-05-30",
+   "unknown": 1187,
    "gfi": 21,
+   "beginner": 29,
+   "intermediate": 34,
+   "advanced": 17,
+   "partial": false
+  },
+  {
+   "bucket": "2026-06-06",
+   "unknown": 1179,
+   "gfi": 23,
    "beginner": 29,
    "intermediate": 37,
    "advanced": 18,
    "partial": false
   },
   {
-   "bucket": "2026-06-12",
-   "unknown": 1211,
+   "bucket": "2026-06-13",
+   "unknown": 1180,
    "gfi": 22,
    "beginner": 33,
    "intermediate": 37,
-   "advanced": 15,
+   "advanced": 16,
    "partial": false
   },
   {
-   "bucket": "2026-06-19",
-   "unknown": 1209,
-   "gfi": 22,
-   "beginner": 33,
-   "intermediate": 37,
-   "advanced": 23,
-   "partial": false
-  },
-  {
-   "bucket": "2026-06-26",
-   "unknown": 1171,
+   "bucket": "2026-06-20",
+   "unknown": 1205,
    "gfi": 22,
    "beginner": 33,
    "intermediate": 37,
@@ -316,8 +307,17 @@
    "partial": false
   },
   {
-   "bucket": "2026-07-03",
-   "unknown": 1118,
+   "bucket": "2026-06-27",
+   "unknown": 1146,
+   "gfi": 21,
+   "beginner": 33,
+   "intermediate": 37,
+   "advanced": 23,
+   "partial": false
+  },
+  {
+   "bucket": "2026-07-04",
+   "unknown": 1120,
    "gfi": 21,
    "beginner": 33,
    "intermediate": 37,
@@ -325,35 +325,35 @@
    "partial": false
   },
   {
-   "bucket": "2026-07-10",
-   "unknown": 1144,
-   "gfi": 18,
-   "beginner": 32,
-   "intermediate": 35,
+   "bucket": "2026-07-11",
+   "unknown": 1141,
+   "gfi": 21,
+   "beginner": 39,
+   "intermediate": 37,
    "advanced": 25,
    "partial": false
   },
   {
-   "bucket": "2026-07-17",
-   "unknown": 1175,
-   "gfi": 22,
-   "beginner": 39,
+   "bucket": "2026-07-18",
+   "unknown": 1173,
+   "gfi": 21,
+   "beginner": 41,
    "intermediate": 37,
    "advanced": 23,
    "partial": false
   },
   {
-   "bucket": "2026-07-24",
-   "unknown": 1201,
+   "bucket": "2026-07-25",
+   "unknown": 1196,
    "gfi": 19,
    "beginner": 40,
    "intermediate": 36,
-   "advanced": 21,
+   "advanced": 22,
    "partial": false
   },
   {
-   "bucket": "2026-07-31",
-   "unknown": 1250,
+   "bucket": "2026-08-01",
+   "unknown": 1234,
    "gfi": 22,
    "beginner": 42,
    "intermediate": 38,
@@ -361,62 +361,62 @@
    "partial": false
   },
   {
-   "bucket": "2026-08-07",
-   "unknown": 1273,
-   "gfi": 20,
-   "beginner": 42,
+   "bucket": "2026-08-08",
+   "unknown": 1271,
+   "gfi": 19,
+   "beginner": 41,
    "intermediate": 37,
    "advanced": 19,
    "partial": false
   },
   {
-   "bucket": "2026-08-14",
-   "unknown": 1265,
-   "gfi": 18,
-   "beginner": 38,
-   "intermediate": 38,
-   "advanced": 20,
+   "bucket": "2026-08-15",
+   "unknown": 1258,
+   "gfi": 15,
+   "beginner": 39,
+   "intermediate": 39,
+   "advanced": 19,
    "partial": false
   },
   {
-   "bucket": "2026-08-21",
-   "unknown": 1309,
-   "gfi": 18,
+   "bucket": "2026-08-22",
+   "unknown": 1302,
+   "gfi": 17,
    "beginner": 38,
    "intermediate": 37,
    "advanced": 20,
    "partial": false
   },
   {
-   "bucket": "2026-08-28",
-   "unknown": 1363,
-   "gfi": 17,
+   "bucket": "2026-08-29",
+   "unknown": 1360,
+   "gfi": 19,
    "beginner": 34,
-   "intermediate": 55,
+   "intermediate": 52,
    "advanced": 31,
    "partial": false
   },
   {
-   "bucket": "2026-09-04",
-   "unknown": 1365,
+   "bucket": "2026-09-05",
+   "unknown": 1348,
    "gfi": 19,
    "beginner": 33,
    "intermediate": 49,
-   "advanced": 30,
+   "advanced": 29,
    "partial": false
   },
   {
-   "bucket": "2026-09-11",
-   "unknown": 1361,
+   "bucket": "2026-09-12",
+   "unknown": 1348,
    "gfi": 19,
    "beginner": 30,
-   "intermediate": 47,
-   "advanced": 21,
+   "intermediate": 44,
+   "advanced": 22,
    "partial": false
   },
   {
-   "bucket": "2026-09-18",
-   "unknown": 1349,
+   "bucket": "2026-09-19",
+   "unknown": 1350,
    "gfi": 18,
    "beginner": 29,
    "intermediate": 43,
@@ -424,8 +424,8 @@
    "partial": false
   },
   {
-   "bucket": "2026-09-25",
-   "unknown": 1396,
+   "bucket": "2026-09-26",
+   "unknown": 1393,
    "gfi": 17,
    "beginner": 28,
    "intermediate": 40,
@@ -433,17 +433,17 @@
    "partial": false
   },
   {
-   "bucket": "2026-10-02",
-   "unknown": 1402,
+   "bucket": "2026-10-03",
+   "unknown": 1411,
    "gfi": 17,
    "beginner": 28,
-   "intermediate": 38,
+   "intermediate": 37,
    "advanced": 20,
    "partial": false
   },
   {
-   "bucket": "2026-10-09",
-   "unknown": 1414,
+   "bucket": "2026-10-10",
+   "unknown": 1412,
    "gfi": 21,
    "beginner": 31,
    "intermediate": 37,
@@ -451,8 +451,8 @@
    "partial": false
   },
   {
-   "bucket": "2026-10-16",
-   "unknown": 1420,
+   "bucket": "2026-10-17",
+   "unknown": 1428,
    "gfi": 20,
    "beginner": 30,
    "intermediate": 41,
@@ -460,44 +460,44 @@
    "partial": false
   },
   {
-   "bucket": "2026-10-23",
-   "unknown": 1447,
+   "bucket": "2026-10-24",
+   "unknown": 1463,
    "gfi": 17,
    "beginner": 27,
-   "intermediate": 41,
+   "intermediate": 39,
    "advanced": 17,
    "partial": false
   },
   {
-   "bucket": "2026-10-30",
-   "unknown": 1483,
+   "bucket": "2026-10-31",
+   "unknown": 1491,
    "gfi": 14,
    "beginner": 26,
    "intermediate": 36,
-   "advanced": 17,
+   "advanced": 16,
    "partial": false
   },
   {
-   "bucket": "2026-11-06",
-   "unknown": 1546,
-   "gfi": 14,
-   "beginner": 29,
-   "intermediate": 34,
+   "bucket": "2026-11-07",
+   "unknown": 1550,
+   "gfi": 16,
+   "beginner": 33,
+   "intermediate": 45,
    "advanced": 15,
    "partial": false
   },
   {
-   "bucket": "2026-11-13",
-   "unknown": 1592,
-   "gfi": 13,
+   "bucket": "2026-11-14",
+   "unknown": 1573,
+   "gfi": 14,
    "beginner": 25,
    "intermediate": 38,
    "advanced": 19,
    "partial": false
   },
   {
-   "bucket": "2026-11-20",
-   "unknown": 1565,
+   "bucket": "2026-11-21",
+   "unknown": 1555,
    "gfi": 12,
    "beginner": 19,
    "intermediate": 32,
@@ -505,44 +505,44 @@
    "partial": false
   },
   {
-   "bucket": "2026-11-27",
-   "unknown": 1555,
+   "bucket": "2026-11-28",
+   "unknown": 1554,
    "gfi": 12,
-   "beginner": 23,
+   "beginner": 22,
    "intermediate": 30,
    "advanced": 17,
    "partial": false
   },
   {
-   "bucket": "2026-12-04",
+   "bucket": "2026-12-05",
    "unknown": 1552,
-   "gfi": 12,
+   "gfi": 17,
    "beginner": 17,
    "intermediate": 30,
    "advanced": 17,
    "partial": false
   },
   {
-   "bucket": "2026-12-11",
-   "unknown": 1607,
-   "gfi": 15,
+   "bucket": "2026-12-12",
+   "unknown": 1601,
+   "gfi": 29,
    "beginner": 18,
-   "intermediate": 30,
-   "advanced": 17,
-   "partial": false
-  },
-  {
-   "bucket": "2026-12-18",
-   "unknown": 1594,
-   "gfi": 14,
-   "beginner": 17,
-   "intermediate": 30,
+   "intermediate": 32,
    "advanced": 17,
    "partial": false
   },
   {
    "bucket": "2026-12-19",
-   "unknown": 1594,
+   "unknown": 1590,
+   "gfi": 13,
+   "beginner": 17,
+   "intermediate": 30,
+   "advanced": 17,
+   "partial": false
+  },
+  {
+   "bucket": "2026-12-20",
+   "unknown": 1590,
    "gfi": 13,
    "beginner": 17,
    "intermediate": 30,
@@ -550,6 +550,6 @@
    "partial": false
   }
  ],
- "generated_at": "2026-12-19T01:12:20.185243+00:00",
+ "generated_at": "2026-12-20T01:13:13.473683+00:00",
  "stale": false
 }

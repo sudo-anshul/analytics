@@ -95,13 +95,13 @@
   },
   {
    "bucket": "2026-W51",
-   "general_user": 24,
+   "general_user": 25,
    "triage": 2,
    "committer": 32,
    "maintainer": 35,
    "partial": true
   }
  ],
- "generated_at": "2026-12-19T01:14:05.557832+00:00",
+ "generated_at": "2026-12-20T01:14:59.594754+00:00",
  "stale": false
 }

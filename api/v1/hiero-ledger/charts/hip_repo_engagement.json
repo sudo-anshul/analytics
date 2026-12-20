@@ -33,7 +33,7 @@
  "window": {
   "kind": "all",
   "days": null,
-  "end": "2026-12-19T01:21:02.490139+00:00"
+  "end": "2026-12-20T01:19:11.059108+00:00"
  },
  "series": [
   {
@@ -59,7 +59,7 @@
    "repo": "hiero-consensus-node",
    "distinct_hips_merged": 40,
    "matched_prs": 236,
-   "total_prs": 5762
+   "total_prs": 5763
   },
   {
    "repo": "hiero-mirror-node",
@@ -131,7 +131,7 @@
    "repo": "hiero-block-node",
    "distinct_hips_merged": 5,
    "matched_prs": 13,
-   "total_prs": 1781
+   "total_prs": 1782
   },
   {
    "repo": "hiero-sdk-python",
@@ -308,6 +308,6 @@
    "total_prs": 4
   }
  ],
- "generated_at": "2026-12-19T01:21:02.490139+00:00",
+ "generated_at": "2026-12-20T01:19:11.059108+00:00",
  "stale": false
 }
