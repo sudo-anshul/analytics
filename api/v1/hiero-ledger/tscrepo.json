@@ -334,7 +334,7 @@
    "reviews_given": 51,
    "merges_done": 21,
    "issues_opened": 15,
-   "labels_applied": 21,
+   "labels_applied": 34,
    "last_active": "2026-11-29 10:36:38+00:00"
   },
   {
@@ -1274,7 +1274,7 @@
   }
  ],
  "row_count": 111,
- "generated_at": "2026-12-20T01:17:28.818374+00:00",
+ "generated_at": "2026-12-21T01:22:44.293339+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -1302,17 +1302,6 @@
    }
   ],
   "30d": [
-   {
-    "account": "georgi-l95",
-    "repo": "hiero-ledger/hiero-sdk-go",
-    "repo_role": "general",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-11-20 21:20:11+00:00"
-   },
    {
     "account": "georgi-l95",
     "repo": "hiero-ledger/tsc",

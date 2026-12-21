@@ -59,7 +59,7 @@
  "window": {
   "kind": "snapshot",
   "days": null,
-  "end": "2026-12-20T01:19:24.509182+00:00"
+  "end": "2026-12-21T01:24:38.186306+00:00"
  },
  "nodes": [
   {
@@ -67,16 +67,16 @@
    "active": 18,
    "total": 32,
    "category": "Tooling / DevEx",
-   "x": -0.2642,
-   "y": -0.1781
+   "x": 0.2317,
+   "y": 0.0435
   },
   {
    "id": "sdk-automations",
    "active": 5,
    "total": 8,
    "category": "Tooling / DevEx",
-   "x": -1.9229,
-   "y": -0.9414
+   "x": 1.4818,
+   "y": 1.1706
   },
   {
    "id": "hiero-sdk-v3-prototyping",
@@ -84,15 +84,23 @@
    "total": 5,
    "category": "SDKs",
    "x": -3.15,
-   "y": -3.4851
+   "y": -3.3801
   },
   {
    "id": "hiero-enterprise-js",
    "active": 4,
    "total": 9,
    "category": "Apps / Integrations",
-   "x": -1.2881,
-   "y": 0.3596
+   "x": 1.2196,
+   "y": -0.1455
+  },
+  {
+   "id": "hiero-streams-rs",
+   "active": 2,
+   "total": 5,
+   "category": "Other",
+   "x": -1.9229,
+   "y": 0.2254
   },
   {
    "id": "hiero-tck-action",
@@ -100,103 +108,95 @@
    "total": 2,
    "category": "Other",
    "x": -2.25,
-   "y": -3.4851
+   "y": -3.3801
   },
   {
    "id": "governance",
    "active": 1,
    "total": 14,
    "category": "Governance",
-   "x": 0.441,
-   "y": 1.4907
-  },
-  {
-   "id": "hiero-streams-rs",
-   "active": 1,
-   "total": 5,
-   "category": "Other",
    "x": 1.9229,
-   "y": -1.0439
+   "y": -1.2763
   },
   {
    "id": "hiero-x402",
-   "active": 0,
+   "active": 1,
    "total": 4,
    "category": "Other",
-   "x": -1.1031,
-   "y": -1.8651
+   "x": 0.4947,
+   "y": 1.7601
   },
   {
    "id": "hiero-checkout",
-   "active": 0,
+   "active": 1,
    "total": 3,
    "category": "Other",
-   "x": -1.7887,
-   "y": 1.8651
+   "x": 0.0607,
+   "y": -1.7601
+  },
+  {
+   "id": "hiero-payment-requests",
+   "active": 1,
+   "total": 2,
+   "category": "Other",
+   "x": -1.35,
+   "y": -3.3801
+  },
+  {
+   "id": "hiero-verify-fn",
+   "active": 1,
+   "total": 2,
+   "category": "Other",
+   "x": -0.45,
+   "y": -3.3801
+  },
+  {
+   "id": "hiero-notifications",
+   "active": 1,
+   "total": 1,
+   "category": "Other",
+   "x": 0.45,
+   "y": -3.3801
+  },
+  {
+   "id": "hiero-receipts",
+   "active": 1,
+   "total": 1,
+   "category": "Other",
+   "x": 1.35,
+   "y": -3.3801
   },
   {
    "id": "hiero-block-verifier-js",
    "active": 0,
    "total": 2,
    "category": "Other",
-   "x": -1.35,
-   "y": -3.4851
+   "x": 2.25,
+   "y": -3.3801
   },
   {
    "id": "hiero-did-sdk-rs",
    "active": 0,
    "total": 2,
    "category": "Identity / DID",
-   "x": -0.45,
-   "y": -3.4851
+   "x": 3.15,
+   "y": -3.3801
   },
   {
    "id": "hiero-journal-rs",
    "active": 0,
    "total": 2,
    "category": "Other",
-   "x": 0.45,
-   "y": -3.4851
-  },
-  {
-   "id": "hiero-payment-requests",
-   "active": 0,
-   "total": 2,
-   "category": "Other",
-   "x": 1.35,
-   "y": -3.4851
-  },
-  {
-   "id": "hiero-verify-fn",
-   "active": 0,
-   "total": 2,
-   "category": "Other",
-   "x": 2.25,
-   "y": -3.4851
+   "x": -3.15,
+   "y": -4.2801
   },
   {
    "id": "hiero-enterprise-proxy",
    "active": 0,
    "total": 1,
    "category": "Apps / Integrations",
-   "x": 3.15,
-   "y": -3.4851
-  },
-  {
-   "id": "hiero-notifications",
-   "active": 0,
-   "total": 1,
-   "category": "Other",
-   "x": -3.15,
-   "y": -4.3851
-  },
-  {
-   "id": "hiero-receipts",
-   "active": 0,
-   "total": 1,
-   "category": "Other",
    "x": -2.25,
-   "y": -4.3851
+   "y": -4.2801
   },
   {
    "id": "hiero-sdk-csharp",
@@ -204,7 +204,7 @@
    "total": 1,
    "category": "SDKs",
    "x": -1.35,
-   "y": -4.3851
+   "y": -4.2801
   },
   {
    "id": "rs-hiero-mirror-node",
@@ -212,7 +212,7 @@
    "total": 1,
    "category": "Core network",
    "x": -0.45,
-   "y": -4.3851
+   "y": -4.2801
   },
   {
    "id": "vscode-hedera-transaction-viewer",
@@ -220,7 +220,7 @@
    "total": 1,
    "category": "Other",
    "x": 0.45,
-   "y": -4.3851
+   "y": -4.2801
   }
  ],
  "edges": [
@@ -280,6 +280,6 @@
    "shared": 3
   }
  ],
- "generated_at": "2026-12-20T01:19:24.509182+00:00",
+ "generated_at": "2026-12-21T01:24:38.186306+00:00",
  "stale": false
 }
