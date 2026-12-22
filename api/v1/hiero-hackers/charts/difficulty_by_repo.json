@@ -35,7 +35,7 @@
  "window": {
   "kind": "all",
   "days": null,
-  "end": "2026-12-21T01:24:29.392074+00:00"
+  "end": "2026-12-22T01:26:19.620290+00:00"
  },
  "series": [
   {
@@ -164,7 +164,7 @@
   },
   {
    "repo": "sdk-automations",
-   "Unknown": 2,
+   "Unknown": 1,
    "Good First Issue": 1,
    "Beginner": 0,
    "Intermediate": 4,
@@ -179,6 +179,6 @@
    "Advanced": 0
   }
  ],
- "generated_at": "2026-12-21T01:24:29.392074+00:00",
+ "generated_at": "2026-12-22T01:26:19.620290+00:00",
  "stale": false
 }

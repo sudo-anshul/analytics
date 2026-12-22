@@ -97,11 +97,11 @@
    "bucket": "2026-W52",
    "general_user": 0,
    "triage": 0,
-   "committer": 0,
+   "committer": 2,
    "maintainer": 0,
    "partial": true
   }
  ],
- "generated_at": "2026-12-21T01:25:21.014107+00:00",
+ "generated_at": "2026-12-22T01:27:29.828679+00:00",
  "stale": false
 }
