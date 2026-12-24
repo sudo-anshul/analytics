@@ -1,6 +1,6 @@
 {
   "api_usage": {
-    "graphql_remaining": 4664,
+    "graphql_remaining": 4002,
     "orgs": {
       "LFDT-CLPR": {
         "datasets": {
@@ -106,11 +106,11 @@
           "codeowner_and_runner": {
             "graphql_points": 0,
             "graphql_requests": 0,
-            "rest_requests": 618
+            "rest_requests": 619
           },
           "contributor_activity": {
-            "graphql_points": 104,
-            "graphql_requests": 104,
+            "graphql_points": 97,
+            "graphql_requests": 97,
             "rest_requests": 0
           },
           "hip_implementation": {
@@ -119,18 +119,18 @@
             "rest_requests": 0
           },
           "issue_label_events": {
-            "graphql_points": 47,
-            "graphql_requests": 12,
+            "graphql_points": 191,
+            "graphql_requests": 159,
             "rest_requests": 0
           },
           "issues": {
-            "graphql_points": 60,
-            "graphql_requests": 25,
+            "graphql_points": 57,
+            "graphql_requests": 22,
             "rest_requests": 0
           },
           "merged_pr_difficulty": {
             "graphql_points": 240,
-            "graphql_requests": 23,
+            "graphql_requests": 21,
             "rest_requests": 0
           },
           "onboarding": {
@@ -139,8 +139,8 @@
             "rest_requests": 0
           },
           "pr_hip_references": {
-            "graphql_points": 15,
-            "graphql_requests": 15,
+            "graphql_points": 14,
+            "graphql_requests": 14,
             "rest_requests": 0
           },
           "preflight": {
@@ -154,18 +154,18 @@
             "rest_requests": 0
           }
         },
-        "graphql_points": 610,
-        "graphql_requests": 263,
-        "rest_requests": 618
+        "graphql_points": 743,
+        "graphql_requests": 397,
+        "rest_requests": 619
       }
     },
     "total": {
-      "graphql_points": 996,
-      "graphql_requests": 405,
-      "rest_requests": 821
+      "graphql_points": 1129,
+      "graphql_requests": 539,
+      "rest_requests": 822
     }
   },
-  "data_as_of": "2026-12-23T01:12:31.207001+00:00",
+  "data_as_of": "2026-12-24T01:12:43.203905+00:00",
   "dataset_refresh": {
     "datasets": {
       "contributor_activity_LFDT-CLPR_all": {
@@ -178,7 +178,7 @@
         "retired": [],
         "rows_after": 239,
         "rows_before": 239,
-        "runs_without_shrink": 7,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "contributor_activity_hiero-hackers_all": {
@@ -189,9 +189,9 @@
         "held": {},
         "overdue": {},
         "retired": [],
-        "rows_after": 3637,
-        "rows_before": 3608,
-        "runs_without_shrink": 7,
+        "rows_after": 3668,
+        "rows_before": 3637,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "contributor_activity_hiero-ledger_all": {
@@ -199,14 +199,14 @@
         "dataset": "contributor_activity_hiero-ledger_all",
         "deferred": [],
         "full_refreshed": [
-          "hiero-ledger/hiero-sdk-rust"
+          "hiero-ledger/hiero-website"
         ],
         "held": {},
         "overdue": {},
         "retired": [],
-        "rows_after": 306281,
-        "rows_before": 306120,
-        "runs_without_shrink": 7,
+        "rows_after": 306394,
+        "rows_before": 306281,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "hip_inventory_hiero-ledger_hiero-improvement-proposals_all": {
@@ -219,7 +219,7 @@
         "retired": [],
         "rows_after": 166,
         "rows_before": 166,
-        "runs_without_shrink": 7,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "issue_label_events_LFDT-CLPR_all": {
@@ -227,14 +227,14 @@
         "dataset": "issue_label_events_LFDT-CLPR_all",
         "deferred": [],
         "full_refreshed": [
-          "LFDT-CLPR/clpr-endpoint"
+          "LFDT-CLPR/.github"
         ],
         "held": {},
         "overdue": {},
         "retired": [],
         "rows_after": 39,
         "rows_before": 39,
-        "runs_without_shrink": 7,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "issue_label_events_hiero-hackers_all": {
@@ -242,14 +242,14 @@
         "dataset": "issue_label_events_hiero-hackers_all",
         "deferred": [],
         "full_refreshed": [
-          "hiero-hackers/hiero-verify-fn"
+          "hiero-hackers/hiero-enterprise-proxy"
         ],
         "held": {},
         "overdue": {},
         "retired": [],
-        "rows_after": 742,
-        "rows_before": 725,
-        "runs_without_shrink": 7,
+        "rows_after": 745,
+        "rows_before": 742,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "issue_label_events_hiero-ledger_all": {
@@ -257,15 +257,14 @@
         "dataset": "issue_label_events_hiero-ledger_all",
         "deferred": [],
         "full_refreshed": [
-          "hiero-ledger/hiero",
-          "hiero-ledger/hiero-cryptography"
+          "hiero-ledger/hiero-consensus-node"
         ],
         "held": {},
         "overdue": {},
         "retired": [],
-        "rows_after": 51955,
-        "rows_before": 51736,
-        "runs_without_shrink": 7,
+        "rows_after": 51798,
+        "rows_before": 51955,
+        "runs_without_shrink": 0,
         "unexplained_loss": {}
       },
       "issues_LFDT-CLPR_all": {
@@ -278,7 +277,7 @@
         "retired": [],
         "rows_after": 42,
         "rows_before": 42,
-        "runs_without_shrink": 7,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "issues_hiero-hackers_all": {
@@ -286,14 +285,14 @@
         "dataset": "issues_hiero-hackers_all",
         "deferred": [],
         "full_refreshed": [
-          "hiero-hackers/hiero-notifications"
+          "hiero-hackers/hiero-journal-rs"
         ],
         "held": {},
         "overdue": {},
         "retired": [],
-        "rows_after": 550,
+        "rows_after": 552,
         "rows_before": 550,
-        "runs_without_shrink": 7,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "issues_hiero-ledger_all": {
@@ -301,14 +300,14 @@
         "dataset": "issues_hiero-ledger_all",
         "deferred": [],
         "full_refreshed": [
-          "hiero-ledger/hiero-sdk-js"
+          "hiero-ledger/hiero-sdk-python"
         ],
         "held": {},
         "overdue": {},
         "retired": [],
-        "rows_after": 35556,
-        "rows_before": 35534,
-        "runs_without_shrink": 7,
+        "rows_after": 35573,
+        "rows_before": 35556,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "merged_pr_difficulty_LFDT-CLPR_all": {
@@ -321,7 +320,7 @@
         "retired": [],
         "rows_after": 36,
         "rows_before": 36,
-        "runs_without_shrink": 7,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "merged_pr_difficulty_hiero-hackers_all": {
@@ -329,14 +328,14 @@
         "dataset": "merged_pr_difficulty_hiero-hackers_all",
         "deferred": [],
         "full_refreshed": [
-          "hiero-hackers/hiero-maintainer-automation-prototype"
+          "hiero-hackers/noobisoft"
         ],
         "held": {},
         "overdue": {},
         "retired": [],
-        "rows_after": 1156,
-        "rows_before": 1145,
-        "runs_without_shrink": 7,
+        "rows_after": 1166,
+        "rows_before": 1156,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "merged_pr_difficulty_hiero-ledger_all": {
@@ -344,15 +343,16 @@
         "dataset": "merged_pr_difficulty_hiero-ledger_all",
         "deferred": [],
         "full_refreshed": [
-          "hiero-ledger/hiero-did-sdk-python",
-          "hiero-ledger/hiero-sdk-swift"
+          "hiero-ledger/hiero-contracts",
+          "hiero-ledger/hiero-hederium",
+          "hiero-ledger/tsc"
         ],
         "held": {},
         "overdue": {},
         "retired": [],
-        "rows_after": 46254,
-        "rows_before": 46224,
-        "runs_without_shrink": 7,
+        "rows_after": 46273,
+        "rows_before": 46254,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       },
       "pr_hip_references_hiero-ledger_hiero-era": {
@@ -360,14 +360,14 @@
         "dataset": "pr_hip_references_hiero-ledger_hiero-era",
         "deferred": [],
         "full_refreshed": [
-          "hiero-ledger/governance"
+          "hiero-ledger/hiero-improvement-proposals"
         ],
         "held": {},
         "overdue": {},
         "retired": [],
-        "rows_after": 29953,
-        "rows_before": 29910,
-        "runs_without_shrink": 7,
+        "rows_after": 29975,
+        "rows_before": 29953,
+        "runs_without_shrink": 8,
         "unexplained_loss": {}
       }
     },
@@ -378,24 +378,24 @@
   "datasets": [
     {
       "bytes": 59832,
-      "fetched_at": "2026-12-23T01:20:23.278134+00:00",
+      "fetched_at": "2026-12-24T01:28:14.419009+00:00",
       "fetched_through": "2026-12-21T16:28:02+00:00",
       "name": "contributor_activity_LFDT-CLPR_all.json",
-      "sha256": "5a8022ef7b85d4b6a594f5b62824c03892ad257cf5e490d65be885cc2de5caf5"
+      "sha256": "4e8efd3d9e8f30ac9a7867f0cb315f0c469cac1bdbd5a34f3671ba98b4e0cbef"
     },
     {
-      "bytes": 897448,
-      "fetched_at": "2026-12-23T01:19:43.077443+00:00",
-      "fetched_through": "2026-12-22T18:21:19+00:00",
+      "bytes": 905013,
+      "fetched_at": "2026-12-24T01:27:22.189665+00:00",
+      "fetched_through": "2026-12-23T21:08:41+00:00",
       "name": "contributor_activity_hiero-hackers_all.json",
-      "sha256": "770a3ebded6c41ad35cce5a97ae90342adce5ab94c281b8d6560ea750c3ba0a4"
+      "sha256": "b9eb84ae83708849fb1669b65a7ec3a28897232591ce89a19c0ee3f3d167daa9"
     },
     {
-      "bytes": 78396252,
-      "fetched_at": "2026-12-23T01:14:17.614535+00:00",
-      "fetched_through": "2026-12-23T00:08:09+00:00",
+      "bytes": 78425168,
+      "fetched_at": "2026-12-24T01:22:20.185390+00:00",
+      "fetched_through": "2026-12-23T23:51:24+00:00",
       "name": "contributor_activity_hiero-ledger_all.json",
-      "sha256": "93fc15cc075a075c528653b758ebbaf8fe070f95077702857307223e7405670b"
+      "sha256": "2e8a77034d95a92eecbb3ce7e34ba29f18c67dd29608d70869ae4e2598b4b070"
     },
     {
       "bytes": 4038,
@@ -413,84 +413,84 @@
     },
     {
       "bytes": 39621,
-      "fetched_at": "2026-12-23T01:19:17.359949+00:00",
+      "fetched_at": "2026-12-24T01:26:54.131512+00:00",
       "fetched_through": "2026-12-15T00:00:00+00:00",
       "name": "hip_inventory_hiero-ledger_hiero-improvement-proposals_all.json",
-      "sha256": "c7537607a0b08c49aa31a571c4f55af56971b1a2835ce76f059b49dd5e88cb86"
+      "sha256": "b6be6ffe36984489fbb80a7a0b1b5080ce4be84aba712dc3f3ae2db11dccf6e0"
     },
     {
       "bytes": 7359,
-      "fetched_at": "2026-12-23T01:20:21.266448+00:00",
+      "fetched_at": "2026-12-24T01:28:12.358125+00:00",
       "fetched_through": "2026-12-09T15:41:38+00:00",
       "name": "issue_label_events_LFDT-CLPR_all.json",
-      "sha256": "a60eb52ba4c7ccb039a37818755634560e9042b6e68dcd1e09c7aaa54a87b576"
+      "sha256": "3f09b82a23314a445215731d215906ed9a420ec31a02ea7ffec77bc47d1cc520"
     },
     {
-      "bytes": 126872,
-      "fetched_at": "2026-12-23T01:19:35.795579+00:00",
-      "fetched_through": "2026-12-22T11:15:53+00:00",
+      "bytes": 127340,
+      "fetched_at": "2026-12-24T01:27:14.145219+00:00",
+      "fetched_through": "2026-12-23T14:47:25+00:00",
       "name": "issue_label_events_hiero-hackers_all.json",
-      "sha256": "732b3ab3459b504f5ee659cfa512f662b50124ae6c1d6caf9b84d4e642c5047a"
+      "sha256": "d5e12a61d5be9a3822a1ec66d5de844cf29a2952cac5de71367741d3b8e0b3f2"
     },
     {
-      "bytes": 8746395,
-      "fetched_at": "2026-12-23T01:12:41.917192+00:00",
-      "fetched_through": "2026-12-23T00:08:11+00:00",
+      "bytes": 8719239,
+      "fetched_at": "2026-12-24T01:20:32.536773+00:00",
+      "fetched_through": "2026-12-23T21:10:50+00:00",
       "name": "issue_label_events_hiero-ledger_all.json",
-      "sha256": "31aab3b0c9118fd8d3da0758dc50f28f3b87c8b842d17ff79d56fc528ca4a9f5"
+      "sha256": "9a6f80815e480526365d2441cf84ff7ca46652bd6f794f50755dcf8c8f52003c"
     },
     {
       "bytes": 11509,
-      "fetched_at": "2026-12-23T01:20:20.541006+00:00",
+      "fetched_at": "2026-12-24T01:28:11.544992+00:00",
       "fetched_through": "2026-12-21T16:28:02+00:00",
       "name": "issues_LFDT-CLPR_all.json",
-      "sha256": "196ecee5ca5990c4fff1952fa614864c69bf141a5a857cc15967d3127aef89ab"
+      "sha256": "aa23bae36fd92ec1b9159f64b0b93eadfaf5a02d24d5451b04289980b390eb22"
     },
     {
-      "bytes": 162794,
-      "fetched_at": "2026-12-23T01:19:33.681313+00:00",
-      "fetched_through": "2026-12-22T18:21:21+00:00",
+      "bytes": 163371,
+      "fetched_at": "2026-12-24T01:27:11.476861+00:00",
+      "fetched_through": "2026-12-23T16:58:37+00:00",
       "name": "issues_hiero-hackers_all.json",
-      "sha256": "36558b8e1c47bb6b071556524b0f7b92c314ab556b42af8596a593cc1aadfbd9"
+      "sha256": "7fcfb674655ec7ca82abcf5d62c1a1c319e699339b689577b4e6dadaf7c20ba8"
     },
     {
-      "bytes": 10097889,
-      "fetched_at": "2026-12-23T01:12:31.207001+00:00",
-      "fetched_through": "2026-12-23T00:08:09+00:00",
+      "bytes": 10102753,
+      "fetched_at": "2026-12-24T01:12:43.203905+00:00",
+      "fetched_through": "2026-12-23T22:16:36+00:00",
       "name": "issues_hiero-ledger_all.json",
-      "sha256": "15bb9519cc1fd7f6980bbca83c05e98e1fa99d77669dadc5f886ea78f00aa628"
+      "sha256": "f384facfe1e44d96073505fdbecd644930a142c7f6c10a0a29cc99dc97bc0d3e"
     },
     {
       "bytes": 11803,
-      "fetched_at": "2026-12-23T01:20:26.176181+00:00",
+      "fetched_at": "2026-12-24T01:28:17.580989+00:00",
       "fetched_through": "2026-12-07T11:49:30+00:00",
       "name": "merged_pr_difficulty_LFDT-CLPR_all.json",
-      "sha256": "cf44df41323f78a0378fd02eb6a1175712101f79c57b688dd5d317debf17319d"
+      "sha256": "d8f64db543cd3928ff47c93e948a653dcc500d0f0d319a3aa378da6e9e8b321e"
     },
     {
-      "bytes": 354579,
-      "fetched_at": "2026-12-23T01:19:52.376441+00:00",
-      "fetched_through": "2026-12-22T18:23:29+00:00",
+      "bytes": 357574,
+      "fetched_at": "2026-12-24T01:27:37.196178+00:00",
+      "fetched_through": "2026-12-23T16:58:43+00:00",
       "name": "merged_pr_difficulty_hiero-hackers_all.json",
-      "sha256": "6c3bc6670c204e00f7b84df5a4bcb20433f082d445e341e4043d37ae93498af2"
+      "sha256": "3ca50813e7bf447c1cda59e4ce20282526f37a21f06d4570262744c0d5653050"
     },
     {
-      "bytes": 14271087,
-      "fetched_at": "2026-12-23T01:17:39.188088+00:00",
-      "fetched_through": "2026-12-22T22:11:23+00:00",
+      "bytes": 14276969,
+      "fetched_at": "2026-12-24T01:25:00.917873+00:00",
+      "fetched_through": "2026-12-23T18:31:39+00:00",
       "name": "merged_pr_difficulty_hiero-ledger_all.json",
-      "sha256": "4cc1a9e39d2bae2b0986e2d3dae88baebf015248d47cb433331002a6e63f213f"
+      "sha256": "442834a63a31be04d736c62ff63820cab696aab8955cb75762472e08d2da93dd"
     },
     {
-      "bytes": 8890611,
-      "fetched_at": "2026-12-23T01:19:29.663233+00:00",
-      "fetched_through": "2026-12-23T00:46:08+00:00",
+      "bytes": 8896849,
+      "fetched_at": "2026-12-24T01:27:07.009530+00:00",
+      "fetched_through": "2026-12-24T00:42:46+00:00",
       "name": "pr_hip_references_hiero-ledger_hiero-era.json",
-      "sha256": "a246ff4fbd4728c47ab564e83c87d62ab1056f6d9857a5c6fb5e8cea9689cfbf"
+      "sha256": "8edd04edc02d7a9c9a647e5ccab805326c0f408bc59094f22ef88a544941607b"
     }
   ],
   "failed_pipelines": [],
-  "generated_at": "2026-12-23T01:20:33.453786+00:00",
+  "generated_at": "2026-12-24T01:28:26.214357+00:00",
   "git_sha": "dc5b57a",
-  "run_id": "51215928732"
+  "run_id": "51480144342"
 }

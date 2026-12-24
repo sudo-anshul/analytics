@@ -34,7 +34,7 @@
  "window": {
   "kind": "all",
   "days": null,
-  "end": "2026-12-23T01:14:31.972841+00:00"
+  "end": "2026-12-24T01:22:35.106359+00:00"
  },
  "series": [
   {
@@ -62,7 +62,7 @@
  "rows": [
   {
    "repo": "hiero-sdk-js",
-   "general_user": 373,
+   "general_user": 375,
    "triage": 12,
    "committer": 2,
    "maintainer": 6
@@ -362,6 +362,6 @@
    "maintainer": 1
   }
  ],
- "generated_at": "2026-12-23T01:14:31.972841+00:00",
+ "generated_at": "2026-12-24T01:22:35.106359+00:00",
  "stale": false
 }

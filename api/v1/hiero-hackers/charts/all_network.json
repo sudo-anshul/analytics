@@ -59,24 +59,24 @@
  "window": {
   "kind": "snapshot",
   "days": null,
-  "end": "2026-12-23T01:19:43.656392+00:00"
+  "end": "2026-12-24T01:27:22.809080+00:00"
  },
  "nodes": [
   {
    "id": "analytics",
-   "active": 18,
-   "total": 33,
+   "active": 21,
+   "total": 36,
    "category": "Tooling / DevEx",
-   "x": -0.003,
-   "y": -0.0969
+   "x": 0.1412,
+   "y": 0.0277
   },
   {
    "id": "sdk-automations",
    "active": 5,
    "total": 8,
    "category": "Tooling / DevEx",
-   "x": -1.5348,
-   "y": 0.3487
+   "x": -1.1451,
+   "y": 0.3832
   },
   {
    "id": "hiero-sdk-v3-prototyping",
@@ -91,16 +91,16 @@
    "active": 4,
    "total": 9,
    "category": "Apps / Integrations",
-   "x": -0.3444,
-   "y": 0.7935
+   "x": -0.1835,
+   "y": -0.9457
   },
   {
    "id": "hiero-streams-rs",
    "active": 2,
    "total": 5,
    "category": "Other",
-   "x": 0.9263,
-   "y": -1.9229
+   "x": 0.8626,
+   "y": 1.9229
   },
   {
    "id": "hiero-tck-action",
@@ -115,24 +115,24 @@
    "active": 1,
    "total": 14,
    "category": "Governance",
-   "x": 0.2197,
-   "y": 1.9229
+   "x": 0.5899,
+   "y": -1.9229
   },
   {
    "id": "hiero-x402",
    "active": 1,
    "total": 4,
    "category": "Other",
-   "x": -1.5181,
-   "y": -0.7405
+   "x": -1.6835,
+   "y": -0.7014
   },
   {
    "id": "hiero-checkout",
    "active": 1,
    "total": 3,
    "category": "Other",
-   "x": 1.5348,
-   "y": 0.6645
+   "x": 1.6835,
+   "y": -0.6028
   },
   {
    "id": "hiero-payment-requests",
@@ -280,6 +280,6 @@
    "shared": 3
   }
  ],
- "generated_at": "2026-12-23T01:19:43.656392+00:00",
+ "generated_at": "2026-12-24T01:27:22.809080+00:00",
  "stale": false
 }

@@ -290,7 +290,7 @@
    "reviews_given": 792,
    "merges_done": 89,
    "issues_opened": 202,
-   "labels_applied": 192,
+   "labels_applied": 189,
    "last_active": "2026-12-10 17:23:20+00:00"
   },
   {
@@ -972,7 +972,7 @@
    "reviews_given": 887,
    "merges_done": 107,
    "issues_opened": 230,
-   "labels_applied": 89,
+   "labels_applied": 91,
    "last_active": "2026-03-26 17:38:18+00:00"
   },
   {
@@ -1274,33 +1274,10 @@
   }
  ],
  "row_count": 111,
- "generated_at": "2026-12-23T01:18:06.719240+00:00",
+ "generated_at": "2026-12-24T01:25:29.164549+00:00",
  "stale": false,
  "periods": {
-  "7d": [
-   {
-    "account": "georgi-l95",
-    "repo": "hiero-ledger/tsc",
-    "repo_role": "maintainer",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-16 23:29:58+00:00"
-   },
-   {
-    "account": "kantorcodes",
-    "repo": "hiero-ledger/hiero-consensus-specifications",
-    "repo_role": "maintainer",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-16 15:05:20+00:00"
-   }
-  ],
+  "7d": [],
   "30d": [
    {
     "account": "georgi-l95",
