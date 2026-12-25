@@ -58,7 +58,7 @@
   }
  ],
  "row_count": 3,
- "generated_at": "2026-12-24T01:25:23.231639+00:00",
+ "generated_at": "2026-12-25T01:19:38.604738+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -147,6 +147,20 @@
     "triage": 12
    },
    {
+    "repo": "hiero-gradle-conventions",
+    "maintainers": 4,
+    "active_maintainers": 0,
+    "committers": 0,
+    "triage": 0
+   },
+   {
+    "repo": "hiero-consensus-specifications",
+    "maintainers": 5,
+    "active_maintainers": 0,
+    "committers": 2,
+    "triage": 0
+   },
+   {
     "repo": "homebrew-tools",
     "maintainers": 5,
     "active_maintainers": 0,
@@ -210,6 +224,13 @@
     "triage": 0
    },
    {
+    "repo": "tsc",
+    "maintainers": 16,
+    "active_maintainers": 0,
+    "committers": 0,
+    "triage": 0
+   },
+   {
     "repo": "governance",
     "maintainers": 25,
     "active_maintainers": 0,
@@ -245,6 +266,13 @@
     "triage": 11
    },
    {
+    "repo": "hiero-sdk-tck",
+    "maintainers": 4,
+    "active_maintainers": 1,
+    "committers": 5,
+    "triage": 8
+   },
+   {
     "repo": "heka-identity-platform",
     "maintainers": 4,
     "active_maintainers": 1,
@@ -256,20 +284,6 @@
     "maintainers": 4,
     "active_maintainers": 1,
     "committers": 3,
-    "triage": 0
-   },
-   {
-    "repo": "hiero-gradle-conventions",
-    "maintainers": 4,
-    "active_maintainers": 1,
-    "committers": 0,
-    "triage": 0
-   },
-   {
-    "repo": "hiero-consensus-specifications",
-    "maintainers": 5,
-    "active_maintainers": 1,
-    "committers": 2,
     "triage": 0
    },
    {
@@ -306,13 +320,6 @@
     "active_maintainers": 1,
     "committers": 13,
     "triage": 1
-   },
-   {
-    "repo": "tsc",
-    "maintainers": 16,
-    "active_maintainers": 1,
-    "committers": 0,
-    "triage": 0
    }
   ],
   "30d": [
@@ -384,6 +391,13 @@
     "maintainers": 5,
     "active_maintainers": 0,
     "committers": 2,
+    "triage": 0
+   },
+   {
+    "repo": "solo-docs",
+    "maintainers": 7,
+    "active_maintainers": 0,
+    "committers": 3,
     "triage": 0
    },
    {
@@ -476,13 +490,6 @@
     "active_maintainers": 1,
     "committers": 2,
     "triage": 10
-   },
-   {
-    "repo": "solo-docs",
-    "maintainers": 7,
-    "active_maintainers": 1,
-    "committers": 3,
-    "triage": 0
    },
    {
     "repo": "hiero-did-sdk-python",

@@ -28,7 +28,7 @@
  "window": {
   "kind": "trailing",
   "days": 365,
-  "end": "2026-12-24T01:27:14.180197+00:00"
+  "end": "2026-12-25T01:21:10.383882+00:00"
  },
  "series": [
   {
@@ -62,8 +62,8 @@
   {
    "repo": "analytics",
    "Unknown": 3,
-   "Good First Issue": 6,
-   "Beginner": 3,
+   "Good First Issue": 4,
+   "Beginner": 2,
    "Intermediate": 3,
    "Advanced": 0
   },
@@ -157,7 +157,7 @@
   },
   {
    "repo": "sdk-automations",
-   "Unknown": 1,
+   "Unknown": 2,
    "Good First Issue": 1,
    "Beginner": 0,
    "Intermediate": 4,
@@ -172,6 +172,6 @@
    "Advanced": 0
   }
  ],
- "generated_at": "2026-12-24T01:27:14.180197+00:00",
+ "generated_at": "2026-12-25T01:21:10.383882+00:00",
  "stale": false
 }

@@ -28,7 +28,7 @@
  "window": {
   "kind": "trailing",
   "days": 365,
-  "end": "2026-12-24T01:20:34.069367+00:00"
+  "end": "2026-12-25T01:14:54.180756+00:00"
  },
  "series": [
   {
@@ -109,7 +109,7 @@
   },
   {
    "repo": "hiero-consensus-node",
-   "Unknown": 669,
+   "Unknown": 668,
    "Good First Issue": 0,
    "Beginner": 0,
    "Intermediate": 0,
@@ -229,7 +229,7 @@
   },
   {
    "repo": "hiero-sdk-java",
-   "Unknown": 10,
+   "Unknown": 9,
    "Good First Issue": 0,
    "Beginner": 0,
    "Intermediate": 0,
@@ -332,6 +332,6 @@
    "Advanced": 0
   }
  ],
- "generated_at": "2026-12-24T01:20:34.069367+00:00",
+ "generated_at": "2026-12-25T01:14:54.180756+00:00",
  "stale": false
 }

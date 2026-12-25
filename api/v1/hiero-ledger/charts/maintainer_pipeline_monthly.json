@@ -153,11 +153,11 @@
    "bucket": "2026-12",
    "general_user": 53,
    "triage": 4,
-   "committer": 36,
+   "committer": 37,
    "maintainer": 45,
    "partial": true
   }
  ],
- "generated_at": "2026-12-24T01:22:35.019241+00:00",
+ "generated_at": "2026-12-25T01:16:48.197142+00:00",
  "stale": false
 }

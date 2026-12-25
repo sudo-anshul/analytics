@@ -51,7 +51,7 @@
   }
  ],
  "row_count": 2,
- "generated_at": "2026-12-24T01:28:18.057449+00:00",
+ "generated_at": "2026-12-25T01:22:21.683297+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -128,17 +128,24 @@
     "triage": 0
    },
    {
-    "repo": "governance",
+    "repo": "clpr-website",
+    "maintainers": 3,
+    "active_maintainers": 0,
+    "committers": 7,
+    "triage": 0
+   },
+   {
+    "repo": ".github",
     "maintainers": 3,
     "active_maintainers": 0,
     "committers": 0,
     "triage": 0
    },
    {
-    "repo": "clpr-website",
+    "repo": "governance",
     "maintainers": 3,
-    "active_maintainers": 1,
-    "committers": 7,
+    "active_maintainers": 0,
+    "committers": 0,
     "triage": 0
    },
    {
