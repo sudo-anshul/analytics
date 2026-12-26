@@ -133,13 +133,13 @@
   },
   {
    "bucket": "2026",
-   "general_user": 559,
+   "general_user": 560,
    "triage": 8,
    "committer": 65,
    "maintainer": 81,
    "partial": true
   }
  ],
- "generated_at": "2026-12-25T01:16:48.194559+00:00",
+ "generated_at": "2026-12-26T01:14:28.012259+00:00",
  "stale": false
 }

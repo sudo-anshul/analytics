@@ -34,8 +34,8 @@
  "categories": [
   "hiero-mirror-node",
   "hiero-json-rpc-relay",
-  "hiero-block-node",
   "solo",
+  "hiero-block-node",
   "hiero-cryptography",
   "hiero-mirror-node-explorer",
   "hiero-sdk-js",
@@ -46,15 +46,9 @@
  "window": {
   "kind": "trailing",
   "days": 30,
-  "end": "2026-12-25T01:20:27.761427+00:00"
+  "end": "2026-12-26T01:19:39.554249+00:00"
  },
  "rows": [
-  {
-   "repo": "hiero-block-node",
-   "time": "2026-11-25T19:09:09Z",
-   "tag_name": "v0.48.0-rc1",
-   "type": "prerelease"
-  },
   {
    "repo": "hiero-json-rpc-relay",
    "time": "2026-11-26T13:15:48Z",
@@ -194,6 +188,6 @@
    "type": "release"
   }
  ],
- "generated_at": "2026-12-25T01:20:27.761427+00:00",
+ "generated_at": "2026-12-26T01:19:39.554249+00:00",
  "stale": false
 }

@@ -35,7 +35,7 @@
  "window": {
   "kind": "all",
   "days": null,
-  "end": "2026-12-25T01:21:10.379360+00:00"
+  "end": "2026-12-26T01:20:29.514844+00:00"
  },
  "series": [
   {
@@ -68,10 +68,10 @@
  "rows": [
   {
    "repo": "analytics",
-   "Unknown": 3,
-   "Good First Issue": 4,
-   "Beginner": 2,
-   "Intermediate": 3,
+   "Unknown": 2,
+   "Good First Issue": 1,
+   "Beginner": 1,
+   "Intermediate": 1,
    "Advanced": 0
   },
   {
@@ -179,6 +179,6 @@
    "Advanced": 0
   }
  ],
- "generated_at": "2026-12-25T01:21:10.379360+00:00",
+ "generated_at": "2026-12-26T01:20:29.514844+00:00",
  "stale": false
 }

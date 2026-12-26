@@ -1274,7 +1274,7 @@
   }
  ],
  "row_count": 111,
- "generated_at": "2026-12-25T01:19:42.364332+00:00",
+ "generated_at": "2026-12-26T01:18:40.870338+00:00",
  "stale": false,
  "periods": {
   "7d": [],
@@ -1300,17 +1300,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-10 10:01:25+00:00"
-   },
-   {
-    "account": "hendrikebbers",
-    "repo": "hiero-ledger/hiero",
-    "repo_role": "maintainer",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-11-25 15:12:01+00:00"
    },
    {
     "account": "hendrikebbers",

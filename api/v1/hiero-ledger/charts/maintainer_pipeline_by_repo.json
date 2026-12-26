@@ -34,7 +34,7 @@
  "window": {
   "kind": "all",
   "days": null,
-  "end": "2026-12-25T01:16:48.284450+00:00"
+  "end": "2026-12-26T01:14:28.089750+00:00"
  },
  "series": [
   {
@@ -97,7 +97,7 @@
   },
   {
    "repo": "hiero-improvement-proposals",
-   "general_user": 104,
+   "general_user": 105,
    "triage": 0,
    "committer": 75,
    "maintainer": 4
@@ -362,6 +362,6 @@
    "maintainer": 1
   }
  ],
- "generated_at": "2026-12-25T01:16:48.284450+00:00",
+ "generated_at": "2026-12-26T01:14:28.089750+00:00",
  "stale": false
 }
